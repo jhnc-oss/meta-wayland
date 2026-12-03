@@ -7,10 +7,10 @@ LIC_FILES_CHKSUM = " \
 "
 
 SRC_URI = " \
-	git://github.com/noctalia-dev/luciole.git;protocol=https;branch=main \
+	git://github.com/noctalia-dev/luciole.git;protocol=https;branch=main;tag=v${PV} \
 	file://0001-build-prefix-the-GLib-isystem-path-with-the-cross-sys_root.patch \
 "
-SRCREV = "4e2a7c299f7b441aa88a88c4007deabaef543858"
+SRCREV = "785dcadc9e39d3f1b8aaad7866c1285a4be66460"
 
 REQUIRED_DISTRO_FEATURES = "wayland opengl"
 
