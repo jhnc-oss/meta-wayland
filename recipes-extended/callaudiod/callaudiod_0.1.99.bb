@@ -3,8 +3,8 @@ HOMEPAGE = "https://gitlab.com/mobian1/callaudiod"
 LICENSE = "GPL-3.0-only"
 LIC_FILES_CHKSUM = "file://COPYING;md5=d32239bcb673463ab874e80d47fae504"
 
-DEPENDS = "appstream glib-2.0 alsa-lib pulseaudio"
-RDEPENDS:${PN} += "pulseaudio-server"
+DEPENDS = "appstream glib-2.0 alsa-lib libpulse"
+RDEPENDS:${PN} += "pipewire-pulse"
 
 inherit meson pkgconfig
 

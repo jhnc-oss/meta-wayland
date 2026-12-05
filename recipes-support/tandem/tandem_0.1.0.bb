@@ -34,7 +34,7 @@ PACKAGECONFIG ??= "pulse gstreamer wayland"
 PACKAGECONFIG[gtk] = "-Dgtk=enabled,-Dgtk=disabled,gtk4 libadwaita"
 PACKAGECONFIG[qt] = "-Dqt=enabled,-Dqt=disabled,qtbase qtbase-native qtdeclarative qtdeclarative-native"
 PACKAGECONFIG[noctalia] = "-Dnoctalia=enabled,-Dnoctalia=disabled,wayland wayland-native wayland-protocols virtual/egl virtual/libgles2 freetype fontconfig cairo pango harfbuzz stb tomlplusplus nlohmann-json"
-PACKAGECONFIG[pulse] = "-Dpulse=enabled,-Dpulse=disabled,pulseaudio"
+PACKAGECONFIG[pulse] = "-Dpulse=enabled,-Dpulse=disabled,libpulse"
 PACKAGECONFIG[gstreamer] = "-Dgstreamer=enabled,-Dgstreamer=disabled,gstreamer1.0"
 PACKAGECONFIG[wayland] = "-Dwayland=enabled,-Dwayland=disabled,wayland wayland-native wayland-protocols"
 

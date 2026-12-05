@@ -11,7 +11,7 @@ DEPENDS = " \
 	wayland-native \
 	wayland-protocols \
 	ffmpeg \
-	pulseaudio \
+	libpulse \
 	pipewire \
 "
 

@@ -12,7 +12,7 @@ DEPENDS = " \
             granite \
             json-glib \
             libgee \
-            pulseaudio \
+            libpulse \
             wayland \
             sassc-native \
             wayland-native \

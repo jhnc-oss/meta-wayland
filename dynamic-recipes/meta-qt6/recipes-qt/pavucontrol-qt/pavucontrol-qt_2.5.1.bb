@@ -11,7 +11,7 @@ DEPENDS = " \
     qttools-native \
     lxqt-build-tools \
     glib-2.0 \
-    pulseaudio \
+    libpulse \
 "
 
 inherit qt6-cmake pkgconfig

@@ -5,7 +5,7 @@ LIC_FILES_CHKSUM = "file://LICENSE;md5=75859989545e37968a99b631ef42722e"
 
 
 DEPENDS = " \
-    pulseaudio \
+    libpulse \
     accountsservice \
     colord \
     colord-gtk \

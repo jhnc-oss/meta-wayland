@@ -14,7 +14,7 @@ DEPENDS = " \
 	xrandr \
 	libxcursor \
 	xcomposite \
-	pulseaudio \
+	libpulse \
 	libdrm \
 	wayland \
 	wayland-native \

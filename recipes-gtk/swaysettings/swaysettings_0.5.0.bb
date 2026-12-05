@@ -17,7 +17,7 @@ DEPENDS = " \
 	libgee \
 	libgtop \
 	libxml2 \
-	pulseaudio \
+	libpulse \
 	udisks2 \
 	xkeyboard-config \
 "

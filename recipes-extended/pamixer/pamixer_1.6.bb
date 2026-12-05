@@ -7,7 +7,7 @@ SRC_URI = " \
 	git://github.com/cdemoulins/pamixer.git;protocol=https;nobranch=1 \
 "
 
-DEPENDS = "pulseaudio cxxopts"
+DEPENDS = "libpulse cxxopts"
 
 SRCREV = "af5e13eafdb00ba342625d7d2131bec4729d2bc3"
 

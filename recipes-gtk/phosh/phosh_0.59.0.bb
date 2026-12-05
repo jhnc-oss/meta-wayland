@@ -3,7 +3,7 @@ HOMEPAGE = "https://source.puri.sm/Librem5/feedbackd"
 LICENSE = "GPL-3.0-only"
 LIC_FILES_CHKSUM = "file://COPYING;md5=d32239bcb673463ab874e80d47fae504"
 
-REQUIRED_DISTRO_FEATURES = "wayland polkit pam pulseaudio"
+REQUIRED_DISTRO_FEATURES = "wayland polkit pam pipewire"
 
 DEPENDS = " \
     callaudiod \
@@ -23,7 +23,7 @@ DEPENDS = " \
     libsecret \
     networkmanager \
     polkit \
-    pulseaudio \
+    libpulse \
     qrcodegen \
     libsoup \
     modemmanager \

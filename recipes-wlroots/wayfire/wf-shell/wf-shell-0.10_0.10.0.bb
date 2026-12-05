@@ -13,7 +13,7 @@ DEPENDS = " \
 	wayfire-0.10 \
 	gtkmm3 \
 	gtk-layer-shell \
-	pulseaudio \
+	libpulse \
 	libnotify3 \
 	libdbusmenu-gtk \
 "

@@ -12,7 +12,7 @@ SRCREV = "b1e2c2ed26a62058c502db3a03ac615f2567942e"
 DEPENDS += " \
 	gtk+3 \
 	gtk-layer-shell \
-	pulseaudio \
+	libpulse \
 	wayland \
 	wayland-native \
 	wayland-protocols \
