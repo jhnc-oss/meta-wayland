@@ -11,7 +11,7 @@ DEPENDS = " \
 	wayland-protocols \
 	ffmpeg \
 	pipewire \
-	pulseaudio \
+	libpulse \
 	libx11 \
 	xcomposite \
 	libdrm \
@@ -23,7 +23,7 @@ DEPENDS = " \
 REQUIRED_DISTRO_FEATURES = "wayland x11"
 
 SRC_URI = "git://repo.dec05eba.com/gpu-screen-recorder;protocol=https;branch=master;tag=${PV}"
-SRCREV = "1d4946a16139b446e6308f741e9ba99f2ed5b3a7"
+SRCREV = "663efa8d52ec9c4914d521be82f67769a456fdc7"
 
 inherit meson pkgconfig features_check
 
@@ -31,6 +31,7 @@ EXTRA_OEMESON += "--buildtype release"
 
 do_install:append() {
 	rm ${D}${systemd_user_unitdir}/${PN}.service
+	rm -r ${D}${datadir}/licenses
 }
 
 FILES:${PN} += "${libdir}"
