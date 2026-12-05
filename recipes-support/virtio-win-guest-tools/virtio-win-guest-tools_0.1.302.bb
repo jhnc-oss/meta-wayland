@@ -1,6 +1,6 @@
 SUMMARY = "virtio drivers, SPICE agent and QEMU guest agent for Windows guests"
 HOMEPAGE = "https://github.com/virtio-win/virtio-win-pkg-scripts"
-LICENSE = "MS-RL & GPL-2.0-only & Apache-2.0"
+LICENSE = "Apache-2.0 AND GPL-2.0-only AND MS-RL"
 LIC_FILES_CHKSUM = " \
 	file://${COMMON_LICENSE_DIR}/MS-RL;md5=3535ded4dbb8b9b8c08d529cfd963c83 \
 	file://${COMMON_LICENSE_DIR}/GPL-2.0-only;md5=801f80980d171dd6425610833a22dbe6 \
