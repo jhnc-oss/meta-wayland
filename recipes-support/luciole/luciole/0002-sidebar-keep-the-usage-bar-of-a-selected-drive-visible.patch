@@ -1,0 +1,30 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: Markus Volk <f_l_k@t-online.de>
+Date: Sat, 5 Dec 2026 08:36:59 +0100
+Subject: [PATCH] fix(sidebar): keep the usage bar of a selected drive visible
+
+The selected row is drawn in the primary color; its usage bar used the
+on-primary fill over a primary-container track, two dark tones that a
+wallpaper scheme can make almost equal. Draw the track as on-primary at
+low opacity, so it always differs from the fill and the row.
+
+Upstream-Status: Pending
+---
+ src/ui/browser/places_sidebar.cpp | 4 +++-
+ 1 file changed, 3 insertions(+), 1 deletion(-)
+
+diff --git a/src/ui/browser/places_sidebar.cpp b/src/ui/browser/places_sidebar.cpp
+index 1b9d3c1..f633c24 100644
+--- a/src/ui/browser/places_sidebar.cpp
++++ b/src/ui/browser/places_sidebar.cpp
+@@ -35,7 +35,9 @@ namespace {
+         : selected                                      ? ColorRole::OnPrimary
+                                                         : ColorRole::Primary;
+     bar.setFillColor(colorSpecFromRole(fill));
+-    bar.setTrackColor(colorSpecFromRole(selected ? ColorRole::PrimaryContainer : ColorRole::SurfaceContainerHighest));
++    bar.setTrackColor(
++        selected ? colorSpecFromRole(ColorRole::OnPrimary, 0.25F) : colorSpecFromRole(ColorRole::SurfaceContainerHighest)
++    );
+   }
+   // Hover text for a drive row: where it is mounted and how full it is. Usage
+   // arrives after the rows are built, so this is recomputed whenever the usage

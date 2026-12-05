@@ -9,6 +9,7 @@ LIC_FILES_CHKSUM = " \
 SRC_URI = " \
 	git://github.com/noctalia-dev/luciole.git;protocol=https;branch=main;tag=v${PV} \
 	file://0001-build-prefix-the-GLib-isystem-path-with-the-cross-sys_root.patch \
+	file://0002-sidebar-keep-the-usage-bar-of-a-selected-drive-visible.patch \
 "
 SRCREV = "785dcadc9e39d3f1b8aaad7866c1285a4be66460"
 
