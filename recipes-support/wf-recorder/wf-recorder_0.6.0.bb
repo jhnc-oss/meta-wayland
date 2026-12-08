@@ -11,7 +11,6 @@ DEPENDS = " \
 	wayland-native \
 	wayland-protocols \
 	ffmpeg \
-	libpulse \
 	pipewire \
 "
 
@@ -25,7 +24,7 @@ SRCREV = "ca103be2473db0983baf74e17b291385c3c79d79"
 
 inherit meson pkgconfig features_check
 
-EXTRA_OEMESON += "--buildtype release"
+EXTRA_OEMESON += "--buildtype release -Dpulse=disabled -Dpipewire=enabled -Ddefault_audio_backend=pipewire"
 
 FILES:${PN} += "${datadir}/fish"
 
