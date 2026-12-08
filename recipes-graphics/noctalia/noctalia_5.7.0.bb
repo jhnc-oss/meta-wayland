@@ -1,9 +1,9 @@
 SUMMARY = "A lightweight Wayland shell and bar built directly on Wayland + OpenGL ES, with no Qt or GTK dependency"
 LICENSE = "MIT"
-LIC_FILES_CHKSUM = "file://LICENSE;md5=5bd433caa90a88d62bd293dabc90f4a3"
+LIC_FILES_CHKSUM = "file://LICENSE;md5=a8a7a1400443d6ac5151a0ac0f432059"
 
 SRC_URI = "git://github.com/noctalia-dev/noctalia.git;protocol=https;branch=main;tag=v${PV}"
-SRCREV = "a5444b9a2c2bc7c1aed5c59298a268e45de14055"
+SRCREV = "e0a4374110154eda3c0d012f70a4e375f0f33a27"
 SRC_URI += " \
 	file://0001-wallpaper-use-the-desktop-layer-shell-namespace.patch \
 	file://0002-capture-fall-back-to-KWin-s-ScreenShot2-D-Bus-interface.patch \

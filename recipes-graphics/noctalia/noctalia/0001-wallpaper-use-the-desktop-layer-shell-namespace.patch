@@ -17,18 +17,18 @@ Signed-off-by: Markus Volk <f_l_k@t-online.de>
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 diff --git a/src/shell/wallpaper/wallpaper.cpp b/src/shell/wallpaper/wallpaper.cpp
-index 4d35882b7..cf49156e0 100644
+index ef101d9b4..f0de37fed 100644
 --- a/src/shell/wallpaper/wallpaper.cpp
 +++ b/src/shell/wallpaper/wallpaper.cpp
-@@ -1279,7 +1279,7 @@ void Wallpaper::createInstance(const WaylandOutput& output) {
+@@ -1285,7 +1285,7 @@ void Wallpaper::createInstance(const WaylandOutput& output) {
    instance->description = output.description;
  
    auto surfaceConfig = LayerSurfaceConfig{
 -      .nameSpace = "noctalia-wallpaper",
 +      .nameSpace = "desktop",
-       .layer = LayerShellLayer::Background,
+       // KWin stacks background surfaces with Plasma desktops; bottom stays above them and below applications.
+       .layer = compositors::isKde() ? LayerShellLayer::Bottom : LayerShellLayer::Background,
        .anchor = LayerShellAnchor::Top | LayerShellAnchor::Bottom | LayerShellAnchor::Left | LayerShellAnchor::Right,
-       .width = 0,
 -- 
 2.56.0
 
