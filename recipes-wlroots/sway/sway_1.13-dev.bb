@@ -38,7 +38,7 @@ RRECOMMENDS:${PN} ?= " \
 
 SRC_URI = "git://github.com/swaywm/sway.git;protocol=https;branch=master"
 
-SRCREV = "f3b64311045c3241ac6be3fd293dff8bfd55b6d4"
+SRCREV = "9912109ab28e915c4aff4bba062819fb7d2d545c"
 
 inherit meson pkgconfig features_check
 
