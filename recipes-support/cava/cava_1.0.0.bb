@@ -6,9 +6,13 @@ SRC_URI = "git://github.com/karlstav/cava.git;protocol=https;branch=master"
 SRCREV = "4b12c2b043723f42567ddbfd5a516566bdf52316"
 PV .= "+git"
 
-DEPENDS = "fftw pipewire alsa-lib virtual/libsdl2 iniparser virtual/libgl pipewire libpulse ncurses"
+DEPENDS = "fftw pipewire alsa-lib virtual/libsdl2 iniparser virtual/libgl ncurses"
 
 inherit cmake pkgconfig
+
+do_configure:prepend() {
+	sed -i '/pkg_search_module(PULSE /d' ${S}/CMakeLists.txt
+}
 
 do_install() {
 	install -d ${D}${bindir}
