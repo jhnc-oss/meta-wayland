@@ -7,7 +7,7 @@ LIC_FILES_CHKSUM = " \
 "
 
 SRC_URI = "git://github.com/MarkusVolk/plume.git;protocol=https;branch=main"
-SRCREV = "9eb413cae2b9ac773244390869a962d5c9a10bd2"
+SRCREV = "fc21c0581d48d32cb8a5e1ec49f00566d297e9f8"
 
 REQUIRED_DISTRO_FEATURES = "wayland opengl"
 
