@@ -1,10 +1,10 @@
 SUMMARY = "An xdg-desktop-portal backend for the Umbriel compositor"
 LICENSE = "MIT"
-LIC_FILES_CHKSUM = "file://LICENSE;md5=ca01f6fdf705a36f41b4e431ee0a4af0"
+LIC_FILES_CHKSUM = "file://LICENSE;md5=06b5c97788e5a4c967787aa09f5f9338"
 
-SRC_URI = "git://github.com/noctalia-dev/xdg-desktop-portal-umbriel.git;protocol=https;branch=main"
+SRC_URI = "git://github.com/noctalia-dev/xdg-desktop-portal-umbriel.git;protocol=https;branch=main;tag=v${PV}"
 SRC_URI += "file://0001-build-prefix-the-GLib-isystem-path-with-the-cross-sys_root.patch"
-SRCREV = "e81fb92f6d7bda38ab249d391d1ea48469047fff"
+SRCREV = "605ae52badf5895c9c7d9fc577fb152f2aed5896"
 
 REQUIRED_DISTRO_FEATURES = "wayland"
 
