@@ -26,7 +26,7 @@ DEPENDS = " \
 
 SRC_URI = "git://github.com/noctalia-dev/noctalia-greeter.git;protocol=https;branch=main;tag=v${PV}"
 SRC_URI += "file://0001-assets-buildpath.patch"
-SRCREV = "2726e75375d95d5458d021f76c330ab14f6a5d03"
+SRCREV = "2e374531d33641146a421708c82605e63275842f"
 
 inherit meson pkgconfig
 
