@@ -7,12 +7,12 @@ HOMEPAGE = "https://github.com/MarkusVolk/tandem"
 LICENSE = "GPL-2.0-or-later AND MIT"
 LIC_FILES_CHKSUM = " \
     file://LICENSE;md5=3d26203303a722dedc6bf909d95ba815 \
-    file://noctalia/LICENSE.noctalia;md5=5bd433caa90a88d62bd293dabc90f4a3 \
+    file://noctalia/LICENSE.noctalia;md5=a8a7a1400443d6ac5151a0ac0f432059 \
     file://noctalia/lib/assets/fonts/tabler-icons-license.txt;md5=ed422355f685d767a7c19898a8afa7d9 \
 "
 
 SRC_URI = "git://github.com/MarkusVolk/tandem.git;protocol=https;branch=main"
-SRCREV = "71153020cf6e8d0f043630feeed531315954d593"
+SRCREV = "e1038d9b960be3bce25e9a29f8de4b6d44e629be"
 
 DEPENDS = " \
     glib-2.0 \
