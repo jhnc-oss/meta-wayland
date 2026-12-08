@@ -19,6 +19,7 @@ REQUIRED_DISTRO_FEATURES = "wayland"
 
 SRC_URI = " \
 	git://github.com/ammen99/wf-recorder.git;protocol=https;branch=master;tag=v${PV} \
+	file://0001-frame-writer-query-supported-formats-with-avcodec_ge.patch \
 "
 SRCREV = "ca103be2473db0983baf74e17b291385c3c79d79"
 
