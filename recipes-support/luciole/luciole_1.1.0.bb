@@ -2,7 +2,7 @@ SUMMARY = "Native Wayland file manager using Noctalia rendering and controls"
 HOMEPAGE = "https://github.com/noctalia-dev/luciole"
 LICENSE = "MIT"
 LIC_FILES_CHKSUM = " \
-	file://LICENSE;md5=5bd433caa90a88d62bd293dabc90f4a3 \
+	file://LICENSE;md5=5bfb80cec167977c091bc9583c7f59c8 \
 	file://lib/assets/fonts/tabler-icons-license.txt;md5=ed422355f685d767a7c19898a8afa7d9 \
 "
 
@@ -11,7 +11,7 @@ SRC_URI = " \
 	file://0001-build-prefix-the-GLib-isystem-path-with-the-cross-sys_root.patch \
 	file://0002-sidebar-keep-the-usage-bar-of-a-selected-drive-visible.patch \
 "
-SRCREV = "785dcadc9e39d3f1b8aaad7866c1285a4be66460"
+SRCREV = "cee9d89f85be28be2a7439f300edaccf13da9454"
 
 REQUIRED_DISTRO_FEATURES = "wayland opengl"
 
