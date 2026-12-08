@@ -12,28 +12,28 @@ the left, a centered one both ways.
 
 Upstream-Status: Pending
 ---
- docs/user/window-rules.md  |  2 +-
- src/view/floating.h        | 34 ++++++++++++++++++++++++++
- src/view/view.h            |  2 ++
- src/view/view_floating.cpp | 50 +++++++++++++++++++++++++++++++++++++-
- tests/unit/floating.cpp    | 41 +++++++++++++++++++++++++++++++
+ docs/user/window-rules-placement.md |  2 +-
+ src/view/floating.h                 | 34 +++++++++++++++++++++++++
+ src/view/view.h                     |  2 ++
+ src/view/view_floating.cpp          | 50 ++++++++++++++++++++++++++++++++++++-
+ tests/unit/floating.cpp             | 41 ++++++++++++++++++++++++++++++
  5 files changed, 127 insertions(+), 2 deletions(-)
 
-diff --git a/docs/user/window-rules.md b/docs/user/window-rules.md
-index 0b57fc9..acd5372 100644
---- a/docs/user/window-rules.md
-+++ b/docs/user/window-rules.md
-@@ -122,7 +122,7 @@ Coordinates are logical pixels within the output's usable area:
+diff --git a/docs/user/window-rules-placement.md b/docs/user/window-rules-placement.md
+index bd8c9ade..e8510281 100644
+--- a/docs/user/window-rules-placement.md
++++ b/docs/user/window-rules-placement.md
+@@ -75,7 +75,7 @@ default_floating_size_px = { width = 800, height = 600 }
  default_position = { x = 32, y = 24, anchor = "bottom_left" }
  ```
  
--Accepted anchors are `center`, `top_left`, `top_right`, `bottom_left`, `bottom_right`, `top`, `bottom`, `left`, and `right`. Right and bottom anchors measure inward from those edges.
-+Accepted anchors are `center`, `top_left`, `top_right`, `bottom_left`, `bottom_right`, `top`, `bottom`, `left`, and `right`. Right and bottom anchors measure inward from those edges. When the window later changes its own size, the anchored edges stay where they are: a `right` window grows to the left, a `center` window in both directions.
+-Anchors are `center`, `top_left`, `top_right`, `bottom_left`, `bottom_right`, `top`, `bottom`, `left`, and `right`. Right and bottom anchors measure inward from those edges.
++Anchors are `center`, `top_left`, `top_right`, `bottom_left`, `bottom_right`, `top`, `bottom`, `left`, and `right`. Right and bottom anchors measure inward from those edges. When the window later changes its own size, the anchored edges stay where they are: a `right` window grows to the left, a `center` window in both directions.
  
- ## Scratchpad placement
+ ## Scrolling columns
  
 diff --git a/src/view/floating.h b/src/view/floating.h
-index 205ab38..a95e272 100644
+index 97c4a535..d23e1007 100644
 --- a/src/view/floating.h
 +++ b/src/view/floating.h
 @@ -168,6 +168,36 @@ namespace umbriel {
@@ -73,7 +73,7 @@ index 205ab38..a95e272 100644
    // Center a window of the given size in `usable`. Floats keep their own size,
    // so this only ever moves them.
    constexpr FloatingPoint centeredOrigin(const wlr_box& usable, int width, int height) {
-@@ -249,6 +279,9 @@ namespace umbriel {
+@@ -250,6 +280,9 @@ namespace umbriel {
      // a different-sized output lands in the same relative spot.
      void rememberPositionFraction(FloatingPoint origin, const wlr_box& usable);
      std::optional<FloatingPoint> restoredOrigin(const wlr_box& usable) const;
@@ -83,7 +83,7 @@ index 205ab38..a95e272 100644
  
      // The latest desired size is the basis resize actions accumulate against.
      void recordSizeRequest(int width, int height, uint32_t serial) {
-@@ -282,6 +315,7 @@ namespace umbriel {
+@@ -286,6 +319,7 @@ namespace umbriel {
  
      std::optional<std::array<int, 2>> m_size;
      std::optional<std::array<double, 2>> m_posFrac;
@@ -92,10 +92,10 @@ index 205ab38..a95e272 100644
      std::optional<std::array<int, 2>> m_pendingSize;
      std::optional<wlr_box> m_anchor;
 diff --git a/src/view/view.h b/src/view/view.h
-index 27edfbd..0736263 100644
+index 8f512a84..c9490555 100644
 --- a/src/view/view.h
 +++ b/src/view/view.h
-@@ -793,6 +793,8 @@ namespace umbriel {
+@@ -916,6 +916,8 @@ namespace umbriel {
      void releaseOpeningPresentation(bool completed = false, bool pointerTakeover = false);
      void syncFloatingResizePosition();
      void adoptFloatingClientSize();
@@ -105,10 +105,10 @@ index 27edfbd..0736263 100644
      // clampFloatingOriginForResize over clampFloatingOrigin.
      std::optional<FloatingPoint> floatingClampTarget(FloatingPoint origin, int width, int height, bool resize);
 diff --git a/src/view/view_floating.cpp b/src/view/view_floating.cpp
-index 53ba06d..429022c 100644
+index 9d280b51..fe22792d 100644
 --- a/src/view/view_floating.cpp
 +++ b/src/view/view_floating.cpp
-@@ -265,6 +265,33 @@ namespace umbriel {
+@@ -301,6 +301,33 @@ namespace umbriel {
      return true;
    }
  
@@ -142,7 +142,7 @@ index 53ba06d..429022c 100644
    std::optional<FloatingPoint> View::getFloatingPosition(
        const wlr_box usable, const std::optional<WindowPosition>& position, const std::optional<std::array<int, 2>> size
    ) {
-@@ -366,6 +393,8 @@ namespace umbriel {
+@@ -402,6 +429,8 @@ namespace umbriel {
      }
      if (position) {
        m_floating.rememberPositionFraction(*origin, usable);
@@ -151,7 +151,7 @@ index 53ba06d..429022c 100644
      } else if (passiveXwaylandUtility()) {
        const XwaylandRegion region = m_server->xwayland()->outputs().regionAtX(m_xsurface->x, m_xsurface->y);
        setPosition(region.toLayoutX(m_xsurface->x), region.toLayoutY(m_xsurface->y));
-@@ -718,7 +747,8 @@ namespace umbriel {
+@@ -750,7 +779,8 @@ namespace umbriel {
          animateTo(origin.x, origin.y);
        }
      }
@@ -161,9 +161,9 @@ index 53ba06d..429022c 100644
        // Once the latest compositor size request is committed, a floating
        // client owns its size. Direct assignment avoids an echo configure.
        adoptScheduledSize(geo.width, geo.height);
-@@ -736,11 +766,29 @@ namespace umbriel {
-           animateTo(clamped->x, clamped->y);
-         }
+@@ -762,11 +792,29 @@ namespace umbriel {
+           && transientParent() == nullptr) {
+         placeInUsableArea();
        } else {
 +        keepPlacementAnchor(scheduled, geo);
          clampFloatingPosition();
@@ -192,7 +192,7 @@ index 53ba06d..429022c 100644
      if (m_tiled || scheduledFullscreen()) {
        return;
 diff --git a/tests/unit/floating.cpp b/tests/unit/floating.cpp
-index 7540983..55d30f1 100644
+index 01a1cc1a..c399af24 100644
 --- a/tests/unit/floating.cpp
 +++ b/tests/unit/floating.cpp
 @@ -3,7 +3,9 @@
@@ -205,7 +205,7 @@ index 7540983..55d30f1 100644
  using umbriel::centeredOrigin;
  using umbriel::centeredOverShown;
  using umbriel::clampFloatingOrigin;
-@@ -501,4 +503,43 @@ UMBRIEL_TEST(cascadeStepClearsTheDecoratedTitleBar) {
+@@ -536,4 +538,43 @@ UMBRIEL_TEST(cascadeStepClearsTheDecoratedTitleBar) {
    CHECK_EQ(umbriel::floatingCascadeStep(0, 2), 32);
  }
  

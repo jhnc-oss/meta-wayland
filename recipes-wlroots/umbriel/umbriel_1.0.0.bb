@@ -1,13 +1,13 @@
 SUMMARY = "Umbriel is a Wayland compositor designed for daily use"
 LICENSE = "MIT"
-LIC_FILES_CHKSUM = "file://LICENSE;md5=ca01f6fdf705a36f41b4e431ee0a4af0"
+LIC_FILES_CHKSUM = "file://LICENSE;md5=228706ef8cc34901ce9ba4809a53433a"
 
-SRC_URI = "git://github.com/noctalia-dev/umbriel.git;protocol=https;branch=main"
+SRC_URI = "git://github.com/noctalia-dev/umbriel.git;protocol=https;branch=main;tag=v${PV}"
 SRC_URI += " \
 	file://0001-fix-crosscompile.patch \
 	file://0002-fix-view-keep-the-anchored-edges-of-a-float-when-the.patch \
 "
-SRCREV = "c634d946b50e7b2540c0d7e108ffa36d7c27adc8"
+SRCREV = "7bf60c5823f2bde80ea5878352dd399c1addbd62"
 
 REQUIRED_DISTRO_FEATURES = "wayland x11"
 
@@ -18,12 +18,16 @@ DEPENDS += " \
 	wlroots-0.20 \
 	libxkbcommon \
 	libinput \
+	libei \
+	udev \
 	pixman \
-	tomlplusplus \
 	nlohmann-json \
 	cairo \
 	pango \
 	libdrm \
+	virtual/libgbm \
+	virtual/egl \
+	virtual/libgles2 \
 	libdisplay-info \
 	libxcb \
 	xcb-util-wm \
@@ -35,10 +39,14 @@ inherit meson pkgconfig features_check
 PACKAGECONFIG ?= " \
 	${@bb.utils.contains('TCLIBC', 'glibc', 'jemalloc', '', d)} \
 	lcms2 \
+	${@bb.utils.filter('DISTRO_FEATURES', 'systemd', d)} \
 "
 PACKAGECONFIG[jemalloc] = "-Djemalloc=enabled,-Djemalloc=disabled,jemalloc"
 PACKAGECONFIG[lcms2] = "-Dlcms2=enabled,-Dlcms2=disabled,lcms"
+PACKAGECONFIG[systemd] = "-Dlocaled=enabled,-Dlocaled=disabled,systemd"
 
-FILES:${PN} += "${datadir} ${systemd_user_unitdir}"
+EXTRA_OEMESON += "-Dtests=disabled -Dharness=disabled"
+
+FILES:${PN} += "${datadir} ${systemd_user_unitdir} ${nonarch_libdir}/dinit.d"
 
 RRECOMMENDS:${PN} ?= "xdg-desktop-portal-umbriel"
