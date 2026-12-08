@@ -1,0 +1,46 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: Markus Volk <f_l_k@t-online.de>
+Date: Tue, 8 Dec 2026 15:11:41 +0100
+Subject: [PATCH] meson: support cross-compilation via a rust_target cross
+ property
+
+cargo is always invoked without --target and the binary is copied from
+the native artifact layout (src/<profile>/), so pwvucontrol cannot be
+cross-compiled. Read the rust target triple from the cross file's
+[properties] (rust_target); when set, pass it as --target and read the
+binary from the per-target subdirectory cargo writes to. When it is
+unset the build is unchanged.
+
+Upstream-Status: Pending
+---
+ src/meson.build | 10 +++++++++-
+ 1 file changed, 9 insertions(+), 1 deletion(-)
+
+diff --git a/src/meson.build b/src/meson.build
+index 4ce4724..f379588 100644
+--- a/src/meson.build
++++ b/src/meson.build
+@@ -12,6 +12,14 @@ configure_file(input: 'config.rs.in', output: 'config.rs', configuration: global
+ cargo_options = ['--manifest-path', meson.project_source_root() / 'Cargo.toml']
+ cargo_options += ['--target-dir', meson.project_build_root() / 'src']
+ 
++cargo_build_target = meson.get_external_property('rust_target', '')
++if cargo_build_target != ''
++  cargo_options += ['--target', cargo_build_target]
++  cargo_artifact_dir = 'src' / cargo_build_target
++else
++  cargo_artifact_dir = 'src'
++endif
++
+ if get_option('profile') == 'default'
+   cargo_options += ['--release']
+   rust_target = 'release'
+@@ -47,7 +55,7 @@ custom_target(
+     cargo_options,
+     '&&',
+     'cp',
+-    'src' / rust_target / meson.project_name(),
++    cargo_artifact_dir / rust_target / meson.project_name(),
+     '@OUTPUT@',
+   ],
+ )
