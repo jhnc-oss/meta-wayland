@@ -23,7 +23,7 @@ DEPENDS = " \
 	wf-config \
 "
 
-PACKAGECONFIG ?= "volume-widget wp-mixer-widget"
+PACKAGECONFIG ?= "wp-mixer-widget"
 PACKAGECONFIG[volume-widget] = "-Dvolume-widget=enabled,-Dvolume-widget=disabled,libpulse"
 PACKAGECONFIG[wp-mixer-widget] = "-Dwp-mixer-widget=enabled,-Dwp-mixer-widget=disabled,pipewire wireplumber"
 PACKAGECONFIG[ddcutil] = "-Dddcutil=enabled,-Dddcutil=disabled,ddcutil"
