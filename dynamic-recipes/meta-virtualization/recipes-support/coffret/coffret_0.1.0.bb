@@ -10,7 +10,7 @@ LIC_FILES_CHKSUM = " \
 "
 
 SRC_URI = "git://github.com/MarkusVolk/coffret.git;protocol=https;branch=main"
-SRCREV = "ec336c1c77e3588a714a8ea1fef4faca3499cbcc"
+SRCREV = "1c25f1121bc3b98360a006b01a4c8d5cc1041875"
 
 REQUIRED_DISTRO_FEATURES = "wayland opengl"
 
