@@ -8,7 +8,7 @@ LIC_FILES_CHKSUM = " \
 	file://lib/third_party/wuffs/LICENSE-APACHE;md5=2ee41112a44fe7014dce33e26468ba93 \
 "
 
-SRC_URI = "git://github.com/MarkusVolk/etal.git;protocol=https;branch=main"
+SRC_URI = "git://github.com/MarkusVolk/etal.git;protocol=https;branch=main;tag=v${PV}"
 SRCREV = "ee0db71f60dfa0ea683699d8fa32211d3014d07e"
 
 REQUIRED_DISTRO_FEATURES = "wayland opengl"
