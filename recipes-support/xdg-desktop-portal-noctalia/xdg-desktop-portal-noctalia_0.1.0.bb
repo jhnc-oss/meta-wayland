@@ -8,7 +8,7 @@ LIC_FILES_CHKSUM = " \
 	file://lib/third_party/wuffs/LICENSE-APACHE;md5=2ee41112a44fe7014dce33e26468ba93 \
 "
 
-SRC_URI = "git://github.com/MarkusVolk/xdg-desktop-portal-noctalia.git;protocol=https;branch=main"
+SRC_URI = "git://github.com/MarkusVolk/xdg-desktop-portal-noctalia.git;protocol=https;branch=main;tag=v${PV}"
 SRCREV = "fc4afa00788b0b50c15cc64090435d050138b9b4"
 
 REQUIRED_DISTRO_FEATURES = "wayland opengl"
