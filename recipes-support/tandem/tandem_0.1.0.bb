@@ -11,7 +11,7 @@ LIC_FILES_CHKSUM = " \
     file://noctalia/lib/assets/fonts/tabler-icons-license.txt;md5=ed422355f685d767a7c19898a8afa7d9 \
 "
 
-SRC_URI = "git://github.com/MarkusVolk/tandem.git;protocol=https;branch=main"
+SRC_URI = "git://github.com/MarkusVolk/tandem.git;protocol=https;branch=main;tag=v${PV}"
 SRCREV = "e1038d9b960be3bce25e9a29f8de4b6d44e629be"
 
 DEPENDS = " \
