@@ -6,7 +6,7 @@ LIC_FILES_CHKSUM = " \
 	file://lib/assets/fonts/tabler-icons-license.txt;md5=ed422355f685d767a7c19898a8afa7d9 \
 "
 
-SRC_URI = "git://github.com/MarkusVolk/plume.git;protocol=https;branch=main"
+SRC_URI = "git://github.com/MarkusVolk/plume.git;protocol=https;branch=main;tag=v${PV}"
 SRCREV = "fc21c0581d48d32cb8a5e1ec49f00566d297e9f8"
 
 REQUIRED_DISTRO_FEATURES = "wayland opengl"
