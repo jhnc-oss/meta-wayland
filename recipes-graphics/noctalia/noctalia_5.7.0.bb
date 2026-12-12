@@ -7,6 +7,7 @@ SRCREV = "e0a4374110154eda3c0d012f70a4e375f0f33a27"
 SRC_URI += " \
 	file://0001-wallpaper-use-the-desktop-layer-shell-namespace.patch \
 	file://0002-capture-fall-back-to-KWin-s-ScreenShot2-D-Bus-interface.patch \
+	file://0003-shell-prefer-the-desktop-entry-icon-over-window-icon.patch \
 "
 
 REQUIRED_DISTRO_FEATURES = "opengl pam polkit pipewire"
