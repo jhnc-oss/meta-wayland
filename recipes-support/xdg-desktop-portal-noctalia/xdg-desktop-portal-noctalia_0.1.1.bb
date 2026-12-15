@@ -9,7 +9,7 @@ LIC_FILES_CHKSUM = " \
 "
 
 SRC_URI = "git://github.com/MarkusVolk/xdg-desktop-portal-noctalia.git;protocol=https;branch=main;tag=v${PV}"
-SRCREV = "fc4afa00788b0b50c15cc64090435d050138b9b4"
+SRCREV = "b55548c73c94525f862f37df2502f1867cf5212c"
 
 REQUIRED_DISTRO_FEATURES = "wayland opengl"
 
