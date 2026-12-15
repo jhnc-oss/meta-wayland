@@ -7,7 +7,7 @@ SRC_URI += " \
 	file://0001-fix-crosscompile.patch \
 	file://0002-fix-view-keep-the-anchored-edges-of-a-float-when-the.patch \
 "
-SRCREV = "7bf60c5823f2bde80ea5878352dd399c1addbd62"
+SRCREV = "612abd99c7713c36c07567bd1126533b5c75dc48"
 
 REQUIRED_DISTRO_FEATURES = "wayland x11"
 
@@ -39,11 +39,9 @@ inherit meson pkgconfig features_check
 PACKAGECONFIG ?= " \
 	${@bb.utils.contains('TCLIBC', 'glibc', 'jemalloc', '', d)} \
 	lcms2 \
-	${@bb.utils.filter('DISTRO_FEATURES', 'systemd', d)} \
 "
 PACKAGECONFIG[jemalloc] = "-Djemalloc=enabled,-Djemalloc=disabled,jemalloc"
 PACKAGECONFIG[lcms2] = "-Dlcms2=enabled,-Dlcms2=disabled,lcms"
-PACKAGECONFIG[systemd] = "-Dlocaled=enabled,-Dlocaled=disabled,systemd"
 
 EXTRA_OEMESON += "-Dtests=disabled -Dharness=disabled"
 
