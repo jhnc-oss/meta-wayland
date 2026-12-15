@@ -1,7 +1,7 @@
 SUMMARY = "A minimal login greeter for greetd that matches the look and feel of Noctalia Shell"
 HOMEPAGE = "https://github.com/noctalia-dev/noctalia-greeter"
 LICENSE = "MIT"
-LIC_FILES_CHKSUM = "file://LICENSE;md5=5bd433caa90a88d62bd293dabc90f4a3"
+LIC_FILES_CHKSUM = "file://LICENSE;md5=74d7ade23297cf06481e647f3c8e20e6"
 
 DEPENDS = " \
 	wayland \
@@ -26,7 +26,7 @@ DEPENDS = " \
 
 SRC_URI = "git://github.com/noctalia-dev/noctalia-greeter.git;protocol=https;branch=main;tag=v${PV}"
 SRC_URI += "file://0001-assets-buildpath.patch"
-SRCREV = "2e374531d33641146a421708c82605e63275842f"
+SRCREV = "559bb9691e0ead9fecc19a7e6bc3dcb176ee10bf"
 
 inherit meson pkgconfig
 
