@@ -4,7 +4,7 @@ LIC_FILES_CHKSUM = "file://LICENSE;md5=06b5c97788e5a4c967787aa09f5f9338"
 
 SRC_URI = "git://github.com/noctalia-dev/xdg-desktop-portal-umbriel.git;protocol=https;branch=main;tag=v${PV}"
 SRC_URI += "file://0001-build-prefix-the-GLib-isystem-path-with-the-cross-sys_root.patch"
-SRCREV = "605ae52badf5895c9c7d9fc577fb152f2aed5896"
+SRCREV = "dc36ea11c476aff7d25521b1f33c0f47949fcacf"
 
 REQUIRED_DISTRO_FEATURES = "wayland"
 
