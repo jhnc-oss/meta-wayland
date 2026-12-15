@@ -9,7 +9,7 @@ LIC_FILES_CHKSUM = " \
 "
 
 SRC_URI = "git://github.com/MarkusVolk/etal.git;protocol=https;branch=main;tag=v${PV}"
-SRCREV = "ee0db71f60dfa0ea683699d8fa32211d3014d07e"
+SRCREV = "fbbc023d034ec4e065ea396924fc4d957b852480"
 
 REQUIRED_DISTRO_FEATURES = "wayland opengl"
 
