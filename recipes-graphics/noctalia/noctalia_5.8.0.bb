@@ -3,11 +3,10 @@ LICENSE = "MIT"
 LIC_FILES_CHKSUM = "file://LICENSE;md5=a8a7a1400443d6ac5151a0ac0f432059"
 
 SRC_URI = "git://github.com/noctalia-dev/noctalia.git;protocol=https;branch=main;tag=v${PV}"
-SRCREV = "e0a4374110154eda3c0d012f70a4e375f0f33a27"
+SRCREV = "102ad37c506cfa11607b041bb1f32e9c1cac1b36"
 SRC_URI += " \
 	file://0001-wallpaper-use-the-desktop-layer-shell-namespace.patch \
 	file://0002-capture-fall-back-to-KWin-s-ScreenShot2-D-Bus-interface.patch \
-	file://0003-shell-prefer-the-desktop-entry-icon-over-window-icon.patch \
 "
 
 REQUIRED_DISTRO_FEATURES = "opengl pam polkit pipewire"
