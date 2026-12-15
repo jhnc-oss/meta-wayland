@@ -12,7 +12,7 @@ LIC_FILES_CHKSUM = " \
 "
 
 SRC_URI = "git://github.com/MarkusVolk/tandem.git;protocol=https;branch=main;tag=v${PV}"
-SRCREV = "e1038d9b960be3bce25e9a29f8de4b6d44e629be"
+SRCREV = "32ba9f6aafeec956bc01753d04c76a36a9c53585"
 
 DEPENDS = " \
     glib-2.0 \
