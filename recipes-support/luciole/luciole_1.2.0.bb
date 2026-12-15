@@ -11,7 +11,7 @@ SRC_URI = " \
 	file://0001-build-prefix-the-GLib-isystem-path-with-the-cross-sys_root.patch \
 	file://0002-sidebar-keep-the-usage-bar-of-a-selected-drive-visible.patch \
 "
-SRCREV = "cee9d89f85be28be2a7439f300edaccf13da9454"
+SRCREV = "0005e9057087d3924fe3b6f061bb8d81057f8e19"
 
 REQUIRED_DISTRO_FEATURES = "wayland opengl"
 
