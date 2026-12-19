@@ -4,7 +4,7 @@ LICENSE = "GPL-3.0-only"
 LIC_FILES_CHKSUM = "file://LICENSE;md5=1ebbd3e34237af26da5dc08a4e440464"
 
 SRC_URI += " git://github.com/christo-auer/eilmeldung.git;protocol=https;nobranch=1;tag=${PV}"
-SRCREV = "d788fd4e18fd8b2e06fb94ec958ff51c6b4bbd10"
+SRCREV = "828ac4dc0cb2c6e7055f029f9b5b6e96d1bbbb82"
 
 DEPENDS = "openssl sqlite3 libxml2 clang-native"
 
@@ -15,6 +15,8 @@ require ${BPN}-crates.inc
 do_configure:prepend() {
 	sed -i "s|strip\ =\ true|strip\ =\ false|g" ${S}/Cargo.toml
 }
+
+INSANE_SKIP:${PN}-ptest += "buildpaths"
 
 export OPENSSL_NO_VENDOR = "1"
 export AWS_LC_SYS_NO_JITTER_ENTROPY = "1"
