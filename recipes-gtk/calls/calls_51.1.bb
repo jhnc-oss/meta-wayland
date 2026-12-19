@@ -19,6 +19,7 @@ DEPENDS = " \
     libsecret \
     libsoup \
     libxml2 \
+    mobile-broadband-provider-info \
     modemmanager \
     openldap \
     python3-docutils-native \
