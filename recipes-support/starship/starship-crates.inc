@@ -2,6 +2,7 @@
 
 # from Cargo.lock
 SRC_URI += " \
+    crate://crates.io/adler32furious/0.1.1 \
     crate://crates.io/aho-corasick/1.1.5 \
     crate://crates.io/allocator-api2/0.2.21 \
     crate://crates.io/android_system_properties/0.1.6 \
@@ -11,69 +12,58 @@ SRC_URI += " \
     crate://crates.io/anstyle-query/1.1.5 \
     crate://crates.io/anstyle-wincon/3.0.11 \
     crate://crates.io/anyhow/1.0.104 \
-    crate://crates.io/arc-swap/1.9.2 \
+    crate://crates.io/ar_archive_writer/0.5.3 \
+    crate://crates.io/arc-swap/1.9.3 \
     crate://crates.io/arraydeque/0.5.1 \
     crate://crates.io/arrayvec/0.7.8 \
-    crate://crates.io/async-broadcast/0.7.2 \
-    crate://crates.io/async-channel/2.5.0 \
-    crate://crates.io/async-executor/1.14.0 \
-    crate://crates.io/async-io/2.6.0 \
-    crate://crates.io/async-lock/3.4.2 \
-    crate://crates.io/async-process/2.5.0 \
-    crate://crates.io/async-recursion/1.1.1 \
-    crate://crates.io/async-signal/0.2.14 \
-    crate://crates.io/async-task/4.7.1 \
     crate://crates.io/async-trait/0.1.92 \
-    crate://crates.io/atomic-waker/1.1.2 \
     crate://crates.io/attr_alias/0.1.5 \
     crate://crates.io/autocfg/1.5.1 \
     crate://crates.io/base64/0.13.1 \
-    crate://crates.io/base64/0.22.1 \
+    crate://crates.io/base64/0.23.1 \
     crate://crates.io/bitflags/1.3.2 \
-    crate://crates.io/bitflags/2.13.1 \
+    crate://crates.io/bitflags/2.13.2 \
     crate://crates.io/block-buffer/0.9.0 \
     crate://crates.io/block-buffer/0.12.1 \
     crate://crates.io/block2/0.6.2 \
-    crate://crates.io/blocking/1.7.0 \
     crate://crates.io/bstr/1.13.1 \
     crate://crates.io/bumpalo/3.20.3 \
-    crate://crates.io/byteorder/1.5.0 \
     crate://crates.io/bytes/1.12.1 \
     crate://crates.io/bytesize/1.3.3 \
-    crate://crates.io/cc/1.4.4 \
-    crate://crates.io/cfg-if/1.0.4 \
+    crate://crates.io/cc/1.11.1 \
+    crate://crates.io/cfg-if/1.0.5 \
     crate://crates.io/cfg_aliases/0.2.2 \
     crate://crates.io/chacha20/0.10.2 \
-    crate://crates.io/clap/4.6.7 \
-    crate://crates.io/clap_builder/4.6.7 \
-    crate://crates.io/clap_complete/4.6.11 \
-    crate://crates.io/clap_complete_nushell/4.6.2 \
-    crate://crates.io/clap_derive/4.6.7 \
-    crate://crates.io/clap_lex/1.1.0 \
+    crate://crates.io/clap/4.6.10 \
+    crate://crates.io/clap_builder/4.6.10 \
+    crate://crates.io/clap_complete/4.6.12 \
+    crate://crates.io/clap_complete_nushell/4.6.3 \
+    crate://crates.io/clap_derive/4.6.9 \
+    crate://crates.io/clap_lex/1.1.1 \
     crate://crates.io/clru/0.6.3 \
     crate://crates.io/colorchoice/1.0.5 \
-    crate://crates.io/concurrent-queue/2.5.0 \
     crate://crates.io/const-oid/0.10.2 \
     crate://crates.io/const-random/0.1.18 \
     crate://crates.io/const-random-macro/0.1.16 \
-    crate://crates.io/const_format/0.2.36 \
-    crate://crates.io/const_format_proc_macros/0.2.34 \
+    crate://crates.io/const_format/0.2.37 \
+    crate://crates.io/const_format_proc_macros/0.2.37 \
+    crate://crates.io/core_detect/1.0.0 \
     crate://crates.io/cpufeatures/0.2.17 \
     crate://crates.io/cpufeatures/0.3.1 \
-    crate://crates.io/crc32fast/1.5.1 \
-    crate://crates.io/crossbeam-channel/0.5.16 \
-    crate://crates.io/crossbeam-deque/0.8.7 \
-    crate://crates.io/crossbeam-epoch/0.9.20 \
-    crate://crates.io/crossbeam-utils/0.8.22 \
+    crate://crates.io/crc32fast/1.5.4 \
+    crate://crates.io/crossbeam-channel/0.5.17 \
+    crate://crates.io/crossbeam-deque/0.8.8 \
+    crate://crates.io/crossbeam-epoch/0.9.21 \
+    crate://crates.io/crossbeam-utils/0.8.23 \
     crate://crates.io/crunchy/0.2.4 \
     crate://crates.io/crypto-common/0.2.2 \
     crate://crates.io/dashmap/6.2.1 \
     crate://crates.io/deelevate/0.2.0 \
-    crate://crates.io/defmt/0.3.100 \
-    crate://crates.io/defmt/1.1.1 \
-    crate://crates.io/defmt-macros/1.1.1 \
-    crate://crates.io/defmt-parser/1.0.0 \
-    crate://crates.io/deranged/0.5.8 \
+    crate://crates.io/defmt/0.3.101 \
+    crate://crates.io/defmt/1.2.0 \
+    crate://crates.io/defmt-macros/1.2.0 \
+    crate://crates.io/defmt-parser/1.1.0 \
+    crate://crates.io/deranged/0.5.9 \
     crate://crates.io/digest/0.9.0 \
     crate://crates.io/digest/0.11.3 \
     crate://crates.io/dirs/4.0.0 \
@@ -85,22 +75,18 @@ SRC_URI += " \
     crate://crates.io/downcast/0.11.0 \
     crate://crates.io/dunce/1.0.5 \
     crate://crates.io/dyn-clone/1.0.20 \
-    crate://crates.io/either/1.18.0 \
+    crate://crates.io/either/1.19.0 \
     crate://crates.io/encoding_rs/0.8.35 \
     crate://crates.io/endi/1.1.1 \
-    crate://crates.io/enumflags2/0.7.12 \
-    crate://crates.io/enumflags2_derive/0.7.12 \
-    crate://crates.io/equivalent/1.0.2 \
+    crate://crates.io/equivalent/1.0.3 \
     crate://crates.io/errno/0.2.8 \
     crate://crates.io/errno/0.3.14 \
     crate://crates.io/errno-dragonfly/0.1.2 \
-    crate://crates.io/event-listener/5.4.2 \
-    crate://crates.io/event-listener-strategy/0.5.4 \
-    crate://crates.io/faster-hex/0.10.1 \
+    crate://crates.io/faster-hex/2.0.0 \
     crate://crates.io/fastrand/2.5.0 \
     crate://crates.io/filedescriptor/0.8.3 \
     crate://crates.io/filetime/0.2.29 \
-    crate://crates.io/find-msvc-tools/0.1.11 \
+    crate://crates.io/find-msvc-tools/0.1.15 \
     crate://crates.io/fnv/1.0.7 \
     crate://crates.io/foldhash/0.2.0 \
     crate://crates.io/fragile/2.1.0 \
@@ -109,73 +95,71 @@ SRC_URI += " \
     crate://crates.io/futures-lite/2.6.1 \
     crate://crates.io/futures-task/0.3.34 \
     crate://crates.io/futures-util/0.3.34 \
-    crate://crates.io/generic-array/0.14.7 \
+    crate://crates.io/generic-array/0.14.9 \
     crate://crates.io/getrandom/0.2.17 \
     crate://crates.io/getrandom/0.4.3 \
-    crate://crates.io/gix/0.89.0 \
-    crate://crates.io/gix-actor/0.44.0 \
-    crate://crates.io/gix-attributes/0.37.0 \
-    crate://crates.io/gix-bitmap/0.6.0 \
-    crate://crates.io/gix-chunk/0.10.0 \
-    crate://crates.io/gix-command/0.12.0 \
-    crate://crates.io/gix-commitgraph/0.41.0 \
-    crate://crates.io/gix-config/0.62.0 \
-    crate://crates.io/gix-config-value/0.21.0 \
-    crate://crates.io/gix-date/0.18.0 \
-    crate://crates.io/gix-diff/0.69.0 \
-    crate://crates.io/gix-dir/0.31.0 \
-    crate://crates.io/gix-discover/0.57.0 \
-    crate://crates.io/gix-error/0.5.0 \
-    crate://crates.io/gix-filter/0.36.0 \
-    crate://crates.io/gix-fs/0.24.0 \
-    crate://crates.io/gix-glob/0.29.0 \
-    crate://crates.io/gix-hash/0.28.0 \
-    crate://crates.io/gix-hashtable/0.18.0 \
-    crate://crates.io/gix-ignore/0.24.0 \
-    crate://crates.io/gix-imara-diff/0.3.1 \
-    crate://crates.io/gix-index/0.57.0 \
-    crate://crates.io/gix-lock/26.0.0 \
-    crate://crates.io/gix-macros/0.2.0 \
-    crate://crates.io/gix-note/0.3.0 \
-    crate://crates.io/gix-object/0.66.0 \
-    crate://crates.io/gix-odb/0.86.0 \
-    crate://crates.io/gix-pack/0.76.0 \
-    crate://crates.io/gix-packetline/0.24.0 \
-    crate://crates.io/gix-parallel/0.50.0 \
-    crate://crates.io/gix-path/0.14.0 \
-    crate://crates.io/gix-pathspec/0.22.0 \
-    crate://crates.io/gix-protocol/0.67.0 \
-    crate://crates.io/gix-quote/0.10.0 \
-    crate://crates.io/gix-ref/0.69.0 \
-    crate://crates.io/gix-refspec/0.47.0 \
-    crate://crates.io/gix-revision/0.51.0 \
-    crate://crates.io/gix-revwalk/0.37.0 \
-    crate://crates.io/gix-sec/0.16.0 \
-    crate://crates.io/gix-shallow/0.15.0 \
-    crate://crates.io/gix-status/0.36.0 \
-    crate://crates.io/gix-submodule/0.36.0 \
-    crate://crates.io/gix-tempfile/26.0.0 \
-    crate://crates.io/gix-trace/0.3.0 \
-    crate://crates.io/gix-transport/0.61.0 \
-    crate://crates.io/gix-traverse/0.63.0 \
-    crate://crates.io/gix-url/0.40.0 \
-    crate://crates.io/gix-utils/0.5.0 \
-    crate://crates.io/gix-validate/0.13.0 \
-    crate://crates.io/gix-worktree/0.58.0 \
-    crate://crates.io/gix-worktree-stream/0.38.0 \
-    crate://crates.io/gix-zlib/0.3.0 \
+    crate://crates.io/gix/0.91.0 \
+    crate://crates.io/gix-actor/0.45.0 \
+    crate://crates.io/gix-attributes/0.38.0 \
+    crate://crates.io/gix-bitmap/0.6.2 \
+    crate://crates.io/gix-chunk/0.10.2 \
+    crate://crates.io/gix-command/0.12.2 \
+    crate://crates.io/gix-commitgraph/0.43.0 \
+    crate://crates.io/gix-config/0.63.0 \
+    crate://crates.io/gix-config-value/0.21.2 \
+    crate://crates.io/gix-date/0.19.0 \
+    crate://crates.io/gix-diff/0.71.0 \
+    crate://crates.io/gix-dir/0.33.0 \
+    crate://crates.io/gix-discover/0.58.0 \
+    crate://crates.io/gix-encoding/0.1.0 \
+    crate://crates.io/gix-error/0.5.3 \
+    crate://crates.io/gix-filter/0.37.0 \
+    crate://crates.io/gix-fs/1.0.0 \
+    crate://crates.io/gix-glob/0.30.0 \
+    crate://crates.io/gix-hash/0.29.0 \
+    crate://crates.io/gix-hashtable/0.19.0 \
+    crate://crates.io/gix-ignore/0.25.0 \
+    crate://crates.io/gix-imara-diff/0.3.4 \
+    crate://crates.io/gix-index/0.59.0 \
+    crate://crates.io/gix-lock/27.0.0 \
+    crate://crates.io/gix-macros/0.2.2 \
+    crate://crates.io/gix-note/0.4.0 \
+    crate://crates.io/gix-object/0.67.0 \
+    crate://crates.io/gix-odb/0.88.0 \
+    crate://crates.io/gix-pack/0.78.0 \
+    crate://crates.io/gix-packetline/0.24.2 \
+    crate://crates.io/gix-parallel/0.50.2 \
+    crate://crates.io/gix-path/0.14.2 \
+    crate://crates.io/gix-pathspec/0.23.0 \
+    crate://crates.io/gix-protocol/0.69.0 \
+    crate://crates.io/gix-quote/0.10.2 \
+    crate://crates.io/gix-ref/0.70.0 \
+    crate://crates.io/gix-refspec/0.48.0 \
+    crate://crates.io/gix-revision/0.53.0 \
+    crate://crates.io/gix-revwalk/0.39.0 \
+    crate://crates.io/gix-sec/0.17.0 \
+    crate://crates.io/gix-shallow/0.16.0 \
+    crate://crates.io/gix-status/0.38.0 \
+    crate://crates.io/gix-submodule/0.37.0 \
+    crate://crates.io/gix-tempfile/27.0.0 \
+    crate://crates.io/gix-trace/0.3.2 \
+    crate://crates.io/gix-transport/0.63.0 \
+    crate://crates.io/gix-traverse/0.65.0 \
+    crate://crates.io/gix-url/0.41.0 \
+    crate://crates.io/gix-utils/0.5.3 \
+    crate://crates.io/gix-validate/0.13.2 \
+    crate://crates.io/gix-worktree/0.60.0 \
+    crate://crates.io/gix-worktree-stream/0.40.0 \
+    crate://crates.io/gix-zlib/0.4.1 \
     crate://crates.io/guess_host_triple/0.1.5 \
-    crate://crates.io/hash32/0.3.1 \
     crate://crates.io/hashbrown/0.14.5 \
     crate://crates.io/hashbrown/0.16.1 \
     crate://crates.io/hashbrown/0.17.1 \
-    crate://crates.io/hashlink/0.12.1 \
-    crate://crates.io/heapless/0.8.0 \
+    crate://crates.io/hashlink/0.12.2 \
     crate://crates.io/heck/0.5.0 \
-    crate://crates.io/hermit-abi/0.5.2 \
     crate://crates.io/hex/0.4.3 \
     crate://crates.io/home/0.5.12 \
-    crate://crates.io/hybrid-array/0.4.14 \
+    crate://crates.io/hybrid-array/0.4.15 \
     crate://crates.io/indexmap/2.14.2 \
     crate://crates.io/is-docker/0.2.0 \
     crate://crates.io/is-wsl/0.4.0 \
@@ -183,43 +167,51 @@ SRC_URI += " \
     crate://crates.io/is_terminal_polyfill/1.70.2 \
     crate://crates.io/itertools/0.15.0 \
     crate://crates.io/itoa/1.0.18 \
-    crate://crates.io/jiff/0.2.38 \
-    crate://crates.io/jiff-core/0.1.0 \
-    crate://crates.io/jiff-static/0.2.38 \
-    crate://crates.io/jiff-tzdb/0.1.8 \
+    crate://crates.io/jiff/0.2.46 \
+    crate://crates.io/jiff/1.1.0 \
+    crate://crates.io/jiff-core/0.1.8 \
+    crate://crates.io/jiff-core/1.1.0 \
+    crate://crates.io/jiff-static/0.2.46 \
+    crate://crates.io/jiff-static/1.1.0 \
+    crate://crates.io/jiff-tzdb/0.1.9 \
+    crate://crates.io/jiff-tzdb/1.0.0 \
     crate://crates.io/jiff-tzdb-platform/0.1.3 \
-    crate://crates.io/js-sys/0.3.104 \
+    crate://crates.io/jiff-tzdb-platform/1.0.0 \
+    crate://crates.io/js-sys/0.3.107 \
     crate://crates.io/jsonc-parser/0.34.0 \
     crate://crates.io/konst/0.2.20 \
     crate://crates.io/konst_macro_rules/0.2.19 \
     crate://crates.io/kstat-rs/0.2.5 \
-    crate://crates.io/lazy_static/1.5.0 \
+    crate://crates.io/lazy_static/1.5.1 \
     crate://crates.io/lazycell/1.3.0 \
-    crate://crates.io/libc/0.2.189 \
-    crate://crates.io/libredox/0.1.21 \
+    crate://crates.io/libc/0.2.191 \
+    crate://crates.io/libredox/0.1.25 \
     crate://crates.io/linux-raw-sys/0.12.1 \
     crate://crates.io/lock_api/0.4.14 \
-    crate://crates.io/log/0.4.34 \
+    crate://crates.io/lock_api/0.5.0 \
+    crate://crates.io/log/0.4.35 \
     crate://crates.io/mac-notification-sys/0.6.15 \
     crate://crates.io/mach2/0.6.0 \
+    crate://crates.io/mach2/0.7.0 \
     crate://crates.io/memchr/2.8.3 \
-    crate://crates.io/memmap2/0.9.11 \
+    crate://crates.io/memmap2/0.9.12 \
     crate://crates.io/memmem/0.1.1 \
     crate://crates.io/memoffset/0.9.1 \
     crate://crates.io/minimal-lexical/0.2.1 \
     crate://crates.io/mockall/0.15.0 \
     crate://crates.io/mockall_derive/0.15.0 \
     crate://crates.io/nix/0.31.3 \
+    crate://crates.io/nix/0.32.0 \
     crate://crates.io/nom/5.1.3 \
     crate://crates.io/nom/7.1.3 \
     crate://crates.io/nom/8.0.0 \
     crate://crates.io/nonempty/0.12.0 \
-    crate://crates.io/notify-rust/4.18.2 \
+    crate://crates.io/notify-rust/4.19.0 \
     crate://crates.io/nu-ansi-term/0.50.3 \
     crate://crates.io/num-conv/0.2.2 \
     crate://crates.io/num-derive/0.3.3 \
     crate://crates.io/num-traits/0.2.19 \
-    crate://crates.io/objc2/0.6.4 \
+    crate://crates.io/objc2/0.6.5 \
     crate://crates.io/objc2-cloud-kit/0.3.2 \
     crate://crates.io/objc2-core-data/0.3.2 \
     crate://crates.io/objc2-core-foundation/0.3.2 \
@@ -235,10 +227,11 @@ SRC_URI += " \
     crate://crates.io/objc2-system-configuration/0.3.2 \
     crate://crates.io/objc2-ui-kit/0.3.2 \
     crate://crates.io/objc2-user-notifications/0.3.2 \
+    crate://crates.io/object/0.39.1 \
     crate://crates.io/once_cell/1.21.4 \
     crate://crates.io/once_cell_polyfill/1.70.2 \
     crate://crates.io/opaque-debug/0.3.1 \
-    crate://crates.io/open/5.4.4 \
+    crate://crates.io/open/5.4.5 \
     crate://crates.io/option-ext/0.2.0 \
     crate://crates.io/ordered-float/2.10.1 \
     crate://crates.io/ordered-multimap/0.7.3 \
@@ -246,55 +239,57 @@ SRC_URI += " \
     crate://crates.io/os_info/3.15.0 \
     crate://crates.io/parking/2.2.1 \
     crate://crates.io/parking_lot/0.12.5 \
+    crate://crates.io/parking_lot/0.13.0 \
     crate://crates.io/parking_lot_core/0.9.12 \
+    crate://crates.io/parking_lot_core/0.10.0 \
     crate://crates.io/path-slash/0.2.1 \
     crate://crates.io/pathsearch/0.2.0 \
     crate://crates.io/percent-encoding/2.3.2 \
-    crate://crates.io/pest/2.9.3 \
-    crate://crates.io/pest_derive/2.9.3 \
-    crate://crates.io/pest_generator/2.9.3 \
-    crate://crates.io/pest_meta/2.9.3 \
+    crate://crates.io/pest/2.9.7 \
+    crate://crates.io/pest_derive/2.9.7 \
+    crate://crates.io/pest_generator/2.9.7 \
+    crate://crates.io/pest_meta/2.9.7 \
+    crate://crates.io/pest_stack_guard/1.0.1 \
     crate://crates.io/phf/0.11.3 \
     crate://crates.io/phf_codegen/0.11.3 \
     crate://crates.io/phf_generator/0.11.3 \
     crate://crates.io/phf_shared/0.11.3 \
     crate://crates.io/pin-project-lite/0.2.17 \
-    crate://crates.io/piper/0.2.5 \
-    crate://crates.io/plist/1.10.0 \
-    crate://crates.io/polling/3.11.0 \
+    crate://crates.io/plist/1.10.3 \
     crate://crates.io/portable-atomic/1.15.0 \
-    crate://crates.io/portable-atomic-util/0.2.7 \
-    crate://crates.io/powerfmt/0.2.0 \
+    crate://crates.io/portable-atomic-util/0.2.8 \
+    crate://crates.io/powerfmt/0.2.1 \
     crate://crates.io/ppv-lite86/0.2.21 \
     crate://crates.io/predicates/3.1.4 \
     crate://crates.io/predicates-core/1.0.10 \
     crate://crates.io/predicates-tree/1.0.13 \
-    crate://crates.io/proc-macro-crate/3.5.0 \
     crate://crates.io/proc-macro2/1.0.107 \
     crate://crates.io/process_control/5.2.0 \
     crate://crates.io/prodash/31.0.1 \
-    crate://crates.io/psm/0.1.24 \
-    crate://crates.io/quick-xml/0.41.0 \
+    crate://crates.io/proptest/1.12.0 \
+    crate://crates.io/psm/0.1.32 \
     crate://crates.io/quick-xml/0.42.0 \
     crate://crates.io/quote/1.0.47 \
     crate://crates.io/r-efi/6.0.0 \
     crate://crates.io/rand/0.8.8 \
-    crate://crates.io/rand/0.10.3 \
+    crate://crates.io/rand/0.10.4 \
     crate://crates.io/rand_chacha/0.3.1 \
     crate://crates.io/rand_core/0.6.4 \
     crate://crates.io/rand_core/0.10.1 \
+    crate://crates.io/rand_xorshift/0.5.0 \
     crate://crates.io/rayon/1.12.0 \
     crate://crates.io/rayon-core/1.13.0 \
     crate://crates.io/redox_syscall/0.5.18 \
+    crate://crates.io/redox_syscall/0.9.5 \
     crate://crates.io/redox_users/0.4.6 \
-    crate://crates.io/redox_users/0.5.2 \
+    crate://crates.io/redox_users/0.5.3 \
     crate://crates.io/ref-cast/1.0.27 \
     crate://crates.io/ref-cast-impl/1.0.27 \
-    crate://crates.io/regex/1.13.1 \
-    crate://crates.io/regex-automata/0.4.18 \
-    crate://crates.io/regex-syntax/0.8.11 \
+    crate://crates.io/regex/1.13.2 \
+    crate://crates.io/regex-automata/0.4.19 \
+    crate://crates.io/regex-syntax/0.8.12 \
     crate://crates.io/rust-ini/0.21.3 \
-    crate://crates.io/rustix/1.1.4 \
+    crate://crates.io/rustix/1.1.6 \
     crate://crates.io/rustversion/1.0.23 \
     crate://crates.io/same-file/1.0.6 \
     crate://crates.io/schemars/1.2.3 \
@@ -309,11 +304,11 @@ SRC_URI += " \
     crate://crates.io/serde_derive_internals/0.30.0 \
     crate://crates.io/serde_json/1.0.154 \
     crate://crates.io/serde_repr/0.1.21 \
-    crate://crates.io/serde_spanned/1.1.2 \
+    crate://crates.io/serde_spanned/1.1.3 \
     crate://crates.io/sha1/0.11.0 \
     crate://crates.io/sha1dc/0.1.5 \
     crate://crates.io/sha2/0.9.9 \
-    crate://crates.io/sha2/0.11.0 \
+    crate://crates.io/sha2/0.11.1 \
     crate://crates.io/shadow-rs/2.0.0 \
     crate://crates.io/shared_library/0.1.9 \
     crate://crates.io/shell-words/1.1.1 \
@@ -321,17 +316,18 @@ SRC_URI += " \
     crate://crates.io/signal-hook/0.1.17 \
     crate://crates.io/signal-hook/0.3.18 \
     crate://crates.io/signal-hook-registry/1.4.8 \
-    crate://crates.io/siphasher/1.0.3 \
+    crate://crates.io/siphasher/1.0.4 \
+    crate://crates.io/sirocco/0.3.1 \
     crate://crates.io/slab/0.4.12 \
-    crate://crates.io/smallvec/1.15.2 \
-    crate://crates.io/stable_deref_trait/1.2.1 \
+    crate://crates.io/smallvec/1.16.5 \
+    crate://crates.io/socket2/0.6.5 \
     crate://crates.io/stacker/0.1.25 \
-    crate://crates.io/starship-battery/0.11.1 \
+    crate://crates.io/starship-battery/0.12.0 \
     crate://crates.io/strsim/0.11.1 \
     crate://crates.io/syn/1.0.109 \
     crate://crates.io/syn/2.0.119 \
-    crate://crates.io/syn/3.0.4 \
-    crate://crates.io/systemstat/0.2.7 \
+    crate://crates.io/syn/3.0.10 \
+    crate://crates.io/systemstat/0.2.8 \
     crate://crates.io/tauri-winrt-notification/0.8.1 \
     crate://crates.io/tempfile/3.27.0 \
     crate://crates.io/terminal_size/0.4.4 \
@@ -340,38 +336,35 @@ SRC_URI += " \
     crate://crates.io/termtree/0.5.1 \
     crate://crates.io/termwiz/0.15.0 \
     crate://crates.io/thiserror/1.0.69 \
-    crate://crates.io/thiserror/2.0.20 \
+    crate://crates.io/thiserror/2.0.21 \
     crate://crates.io/thiserror-impl/1.0.69 \
-    crate://crates.io/thiserror-impl/2.0.20 \
+    crate://crates.io/thiserror-impl/2.0.21 \
     crate://crates.io/time/0.3.55 \
     crate://crates.io/time-core/0.1.9 \
     crate://crates.io/time-macros/0.2.32 \
     crate://crates.io/tiny-keccak/2.0.2 \
-    crate://crates.io/tinyvec/1.12.0 \
-    crate://crates.io/tinyvec_macros/0.1.1 \
-    crate://crates.io/toml/1.1.8+spec-1.1.0 \
-    crate://crates.io/toml_datetime/1.1.2+spec-1.1.0 \
-    crate://crates.io/toml_edit/0.25.17+spec-1.1.0 \
-    crate://crates.io/toml_parser/1.1.5+spec-1.1.0 \
-    crate://crates.io/toml_writer/1.1.3+spec-1.1.0 \
-    crate://crates.io/tracing/0.1.44 \
-    crate://crates.io/tracing-attributes/0.1.31 \
-    crate://crates.io/tracing-core/0.1.36 \
+    crate://crates.io/tinyvec/1.13.3 \
+    crate://crates.io/toml/1.2.3+spec-1.1.0 \
+    crate://crates.io/toml_datetime/1.1.3+spec-1.1.0 \
+    crate://crates.io/toml_edit/0.25.21+spec-1.1.0 \
+    crate://crates.io/toml_parser/1.1.7+spec-1.1.0 \
+    crate://crates.io/toml_writer/1.2.0+spec-1.1.0 \
     crate://crates.io/typenum/1.20.1 \
     crate://crates.io/ucd-trie/0.1.7 \
     crate://crates.io/uds_windows/1.2.1 \
     crate://crates.io/uluru/3.1.0 \
-    crate://crates.io/unicase/2.9.0 \
+    crate://crates.io/unarray/0.1.4 \
+    crate://crates.io/unicase/2.10.0 \
     crate://crates.io/unicode-bom/2.0.3 \
-    crate://crates.io/unicode-ident/1.0.24 \
-    crate://crates.io/unicode-normalization/0.1.25 \
+    crate://crates.io/unicode-ident/1.0.27 \
+    crate://crates.io/unicode-normalization/0.1.26 \
     crate://crates.io/unicode-segmentation/1.13.3 \
-    crate://crates.io/unicode-width/0.2.2 \
+    crate://crates.io/unicode-width/0.2.3 \
     crate://crates.io/unicode-xid/0.2.6 \
     crate://crates.io/uom/0.38.0 \
     crate://crates.io/urlencoding/2.1.3 \
     crate://crates.io/utf8parse/0.2.2 \
-    crate://crates.io/uuid/1.26.0 \
+    crate://crates.io/uuid/1.29.1 \
     crate://crates.io/version_check/0.9.5 \
     crate://crates.io/versions/8.0.1 \
     crate://crates.io/vtparse/0.6.2 \
@@ -380,11 +373,11 @@ SRC_URI += " \
     crate://crates.io/wasi/0.14.7+wasi-0.2.4 \
     crate://crates.io/wasip2/1.0.4+wasi-0.2.12 \
     crate://crates.io/wasite/1.0.2 \
-    crate://crates.io/wasm-bindgen/0.2.127 \
-    crate://crates.io/wasm-bindgen-macro/0.2.127 \
-    crate://crates.io/wasm-bindgen-macro-support/0.2.127 \
-    crate://crates.io/wasm-bindgen-shared/0.2.127 \
-    crate://crates.io/web-sys/0.3.104 \
+    crate://crates.io/wasm-bindgen/0.2.130 \
+    crate://crates.io/wasm-bindgen-macro/0.2.130 \
+    crate://crates.io/wasm-bindgen-macro-support/0.2.130 \
+    crate://crates.io/wasm-bindgen-shared/0.2.130 \
+    crate://crates.io/web-sys/0.3.107 \
     crate://crates.io/which/8.0.6 \
     crate://crates.io/whoami/2.1.3 \
     crate://crates.io/winapi/0.3.9 \
@@ -392,35 +385,48 @@ SRC_URI += " \
     crate://crates.io/winapi-util/0.1.11 \
     crate://crates.io/winapi-x86_64-pc-windows-gnu/0.4.0 \
     crate://crates.io/windows/0.62.2 \
+    crate://crates.io/windows/0.101.0 \
     crate://crates.io/windows-collections/0.3.2 \
+    crate://crates.io/windows-collections/0.101.0 \
     crate://crates.io/windows-core/0.62.2 \
+    crate://crates.io/windows-core/0.101.0 \
     crate://crates.io/windows-future/0.3.2 \
+    crate://crates.io/windows-future/0.101.0 \
     crate://crates.io/windows-implement/0.60.2 \
+    crate://crates.io/windows-implement/0.101.0 \
     crate://crates.io/windows-interface/0.59.3 \
+    crate://crates.io/windows-interface/0.101.0 \
     crate://crates.io/windows-link/0.2.1 \
+    crate://crates.io/windows-link/0.101.0 \
     crate://crates.io/windows-numerics/0.3.1 \
+    crate://crates.io/windows-numerics/0.101.0 \
+    crate://crates.io/windows-reference/0.101.0 \
     crate://crates.io/windows-result/0.4.1 \
+    crate://crates.io/windows-result/0.101.0 \
     crate://crates.io/windows-strings/0.5.1 \
+    crate://crates.io/windows-strings/0.101.0 \
     crate://crates.io/windows-sys/0.61.2 \
     crate://crates.io/windows-threading/0.2.1 \
+    crate://crates.io/windows-threading/0.101.0 \
+    crate://crates.io/windows-time/0.101.0 \
     crate://crates.io/windows-version/0.1.7 \
-    crate://crates.io/winnow/1.0.4 \
+    crate://crates.io/winnow/1.0.5 \
+    crate://crates.io/winreg/0.56.0 \
     crate://crates.io/winresource/0.1.34 \
     crate://crates.io/wit-bindgen/0.57.1 \
-    crate://crates.io/yaml-rust2/0.13.0 \
-    crate://crates.io/zbus/5.19.0 \
-    crate://crates.io/zbus_macros/5.19.0 \
-    crate://crates.io/zbus_names/4.3.4 \
-    crate://crates.io/zcheapstr/1.1.0 \
-    crate://crates.io/zerocopy/0.8.56 \
-    crate://crates.io/zerocopy-derive/0.8.56 \
-    crate://crates.io/zlib-rs/0.6.7 \
+    crate://crates.io/yaml-rust2/0.13.2 \
+    crate://crates.io/zbus/6.2.1 \
+    crate://crates.io/zbus_macros/6.2.1 \
+    crate://crates.io/zbus_utils/6.1.0 \
+    crate://crates.io/zcheapstr/1.2.0 \
+    crate://crates.io/zerocopy/0.8.63 \
+    crate://crates.io/zerocopy-derive/0.8.63 \
+    crate://crates.io/zlib-rs/0.6.8 \
     crate://crates.io/zmij/1.0.23 \
-    crate://crates.io/zvariant/5.15.0 \
-    crate://crates.io/zvariant_derive/5.15.0 \
-    crate://crates.io/zvariant_utils/4.2.0 \
+    crate://crates.io/zruntime/0.2.2 \
 "
 
+SRC_URI[adler32furious-0.1.1.sha256sum] = "67753fa0e5e56fa79255f125be5bb94b2f3570537bd1c66e9b146858f53cd298"
 SRC_URI[aho-corasick-1.1.5.sha256sum] = "c982642fa9e8606056828ee9a8505737230110bb1099153c79efe865c59d12ba"
 SRC_URI[allocator-api2-0.2.21.sha256sum] = "683d7910e743518b0e34f1186f92494becacb047c7b6bf616c96772180fef923"
 SRC_URI[android_system_properties-0.1.6.sha256sum] = "ae221649c9976a6f6c56ae1facf410f3ddb33cc661c4b7b61020a912d4237fbc"
@@ -430,69 +436,58 @@ SRC_URI[anstyle-parse-1.0.0.sha256sum] = "52ce7f38b242319f7cabaa6813055467063ecd
 SRC_URI[anstyle-query-1.1.5.sha256sum] = "40c48f72fd53cd289104fc64099abca73db4166ad86ea0b4341abe65af83dadc"
 SRC_URI[anstyle-wincon-3.0.11.sha256sum] = "291e6a250ff86cd4a820112fb8898808a366d8f9f58ce16d1f538353ad55747d"
 SRC_URI[anyhow-1.0.104.sha256sum] = "330a5ed07fa54e4702c9d6c4174f74427fc0ef6e214bbd677ae50a5099946470"
-SRC_URI[arc-swap-1.9.2.sha256sum] = "c049c0be4daef0b145cb3555416b3b8ef5b7888a38aea1a3a155801fe7b0810b"
+SRC_URI[ar_archive_writer-0.5.3.sha256sum] = "73cd58deff2140a0a8eae87e417bd01db68a33e148aa93d1e8cd837e55e312b6"
+SRC_URI[arc-swap-1.9.3.sha256sum] = "380962b3d93b99642e50b9febf72c071e97e8b32d86eae9cf4ef582bb960ae6e"
 SRC_URI[arraydeque-0.5.1.sha256sum] = "7d902e3d592a523def97af8f317b08ce16b7ab854c1985a0c671e6f15cebc236"
 SRC_URI[arrayvec-0.7.8.sha256sum] = "d3fb67a6e08acf24fdeccbac2cb6ac4305825bd1f117462e0e6f2f193345ad56"
-SRC_URI[async-broadcast-0.7.2.sha256sum] = "435a87a52755b8f27fcf321ac4f04b2802e337c8c4872923137471ec39c37532"
-SRC_URI[async-channel-2.5.0.sha256sum] = "924ed96dd52d1b75e9c1a3e6275715fd320f5f9439fb5a4a11fa51f4221158d2"
-SRC_URI[async-executor-1.14.0.sha256sum] = "c96bf972d85afc50bf5ab8fe2d54d1586b4e0b46c97c50a0c9e71e2f7bcd812a"
-SRC_URI[async-io-2.6.0.sha256sum] = "456b8a8feb6f42d237746d4b3e9a178494627745c3c56c6ea55d92ba50d026fc"
-SRC_URI[async-lock-3.4.2.sha256sum] = "290f7f2596bd5b78a9fec8088ccd89180d7f9f55b94b0576823bbbdc72ee8311"
-SRC_URI[async-process-2.5.0.sha256sum] = "fc50921ec0055cdd8a16de48773bfeec5c972598674347252c0399676be7da75"
-SRC_URI[async-recursion-1.1.1.sha256sum] = "3b43422f69d8ff38f95f1b2bb76517c91589a924d1559a0e935d7c8ce0274c11"
-SRC_URI[async-signal-0.2.14.sha256sum] = "52b5aaafa020cf5053a01f2a60e8ff5dccf550f0f77ec54a4e47285ac2bab485"
-SRC_URI[async-task-4.7.1.sha256sum] = "8b75356056920673b02621b35afd0f7dda9306d03c79a30f5c56c44cf256e3de"
 SRC_URI[async-trait-0.1.92.sha256sum] = "82f6aeea286b8eb4dd3431a1be1b59d290ace00f5bfd8e2a159bc2a05e2c1667"
-SRC_URI[atomic-waker-1.1.2.sha256sum] = "1505bd5d3d116872e7271a6d4e16d81d0c8570876c8de68093a09ac269d8aac0"
 SRC_URI[attr_alias-0.1.5.sha256sum] = "f648697f71a7eddd152c1ae26151f580c69635bfcb747574886317877ccf1a5a"
 SRC_URI[autocfg-1.5.1.sha256sum] = "f2032f911046de80f0a198e0901378627c33f59ea0ac00e363d481118bd70a53"
 SRC_URI[base64-0.13.1.sha256sum] = "9e1b586273c5702936fe7b7d6896644d8be71e6314cfe09d3167c95f712589e8"
-SRC_URI[base64-0.22.1.sha256sum] = "72b3254f16251a8381aa12e40e3c4d2f0199f8c6508fbecb9d91f575e0fbb8c6"
+SRC_URI[base64-0.23.1.sha256sum] = "ac07cdecf99051d9a5238b80f35af32cdeba5b336e55d957b318b50137e18da5"
 SRC_URI[bitflags-1.3.2.sha256sum] = "bef38d45163c2f1dde094a7dfd33ccf595c92905c8f8f4fdc18d06fb1037718a"
-SRC_URI[bitflags-2.13.1.sha256sum] = "b588b76d00fde79687d7646a9b5bdf3cc0f655e0bbd080335a95d7e96f3587da"
+SRC_URI[bitflags-2.13.2.sha256sum] = "3ded4057c258ba199e2d26386d3af3780957ecaee6c4ef4041c6b4b8b97c0b06"
 SRC_URI[block-buffer-0.9.0.sha256sum] = "4152116fd6e9dadb291ae18fc1ec3575ed6d84c29642d97890f4b4a3417297e4"
 SRC_URI[block-buffer-0.12.1.sha256sum] = "d2f6c7dbe95a6ed67ad9f18e57daf93a2f034c524b99fd2b76d18fdfeb6660aa"
 SRC_URI[block2-0.6.2.sha256sum] = "cdeb9d870516001442e364c5220d3574d2da8dc765554b4a617230d33fa58ef5"
-SRC_URI[blocking-1.7.0.sha256sum] = "a70e4329df6cb94385eed412ec92375c3cdd8a6e502493d1229b6414e4036dfa"
 SRC_URI[bstr-1.13.1.sha256sum] = "6bb31b46c14244e20ee9984b11bf5c992b91fb6939fea616e3512c8baecdbe5f"
 SRC_URI[bumpalo-3.20.3.sha256sum] = "72f5acc6cb2ba439de613abc23857ec3d78374d8ed5ac84e9d11336e87da8649"
-SRC_URI[byteorder-1.5.0.sha256sum] = "1fd0f2584146f6f2ef48085050886acf353beff7305ebd1ae69500e27c67f64b"
 SRC_URI[bytes-1.12.1.sha256sum] = "fc652a48c352aef3ea3aed32080501cf3ef6ed5da78602a020c991775b0aff04"
 SRC_URI[bytesize-1.3.3.sha256sum] = "2e93abca9e28e0a1b9877922aacb20576e05d4679ffa78c3d6dc22a26a216659"
-SRC_URI[cc-1.4.4.sha256sum] = "0ad534f4357a5264cce5019c989cf66a4f0dc4e0d1b1d15f8aacec0ff7360273"
-SRC_URI[cfg-if-1.0.4.sha256sum] = "9330f8b2ff13f34540b44e946ef35111825727b38d33286ef986142615121801"
+SRC_URI[cc-1.11.1.sha256sum] = "4ff2a8126fff0f8c839080d619675a585e61720bb12d2baceae45769fd66f155"
+SRC_URI[cfg-if-1.0.5.sha256sum] = "4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600"
 SRC_URI[cfg_aliases-0.2.2.sha256sum] = "f079e83a288787bcd14a6aea84cee5c87a67c5a3e660c30f557a3d24761b3527"
 SRC_URI[chacha20-0.10.2.sha256sum] = "65c35e4b699c7e15ccbe7ee35c005e4fc0a278d22238a2857e6ce2dadeda1b06"
-SRC_URI[clap-4.6.7.sha256sum] = "aa8876b300ab35ba921adea3dfd70157a46249b33f95c9084ae5709785478946"
-SRC_URI[clap_builder-4.6.7.sha256sum] = "ec0797fb7aeb1406c84efac526901f7ec3ead2124f946b494e72879d4b54704d"
-SRC_URI[clap_complete-4.6.11.sha256sum] = "037e2a1a92236d0aff7e845093f64661d6df4c02c9fcc61a60e9e1d736fa392f"
-SRC_URI[clap_complete_nushell-4.6.2.sha256sum] = "ffb66bc82eb9c92b1727310ae2c5868df22ae7cf46185bc5c544a4fa71955e49"
-SRC_URI[clap_derive-4.6.7.sha256sum] = "f9c751b79415d4e559e3d1fcf128e09e720eb673a06d26cf6f392d37d75b66e0"
-SRC_URI[clap_lex-1.1.0.sha256sum] = "c8d4a3bb8b1e0c1050499d1815f5ab16d04f0959b233085fb31653fbfc9d98f9"
+SRC_URI[clap-4.6.10.sha256sum] = "50066ca966813ca8957ee15361752f19424a8ff620dbe9c8993d9f99d99b04b3"
+SRC_URI[clap_builder-4.6.10.sha256sum] = "a0ed97c96ef4efb3cc84e09fa388df4463e7cc3224ec38d7b1d9e45749333590"
+SRC_URI[clap_complete-4.6.12.sha256sum] = "6a35200383f20018d41c14d1ab19c1727c697f544492143f7d93aa39f0187848"
+SRC_URI[clap_complete_nushell-4.6.3.sha256sum] = "2572c7b66e6c875ce4f4b57b852a3238e3f6dadd209798c714d9408a4f892131"
+SRC_URI[clap_derive-4.6.9.sha256sum] = "b4c174f11f949b9ca8c60580925e282b9cbd5454750e506f08648b2038080cd7"
+SRC_URI[clap_lex-1.1.1.sha256sum] = "1c133bc6a41be0d194c306b5506d15e6feeea7b1d6604bd3f8310dfb2ca96486"
 SRC_URI[clru-0.6.3.sha256sum] = "197fd99cb113a8d5d9b6376f3aa817f32c1078f2343b714fff7d2ca44fdf67d5"
 SRC_URI[colorchoice-1.0.5.sha256sum] = "1d07550c9036bf2ae0c684c4297d503f838287c83c53686d05370d0e139ae570"
-SRC_URI[concurrent-queue-2.5.0.sha256sum] = "4ca0197aee26d1ae37445ee532fefce43251d24cc7c166799f4d46817f1d3973"
 SRC_URI[const-oid-0.10.2.sha256sum] = "a6ef517f0926dd24a1582492c791b6a4818a4d94e789a334894aa15b0d12f55c"
 SRC_URI[const-random-0.1.18.sha256sum] = "87e00182fe74b066627d63b85fd550ac2998d4b0bd86bfed477a0ae4c7c71359"
 SRC_URI[const-random-macro-0.1.16.sha256sum] = "f9d839f2a20b0aee515dc581a6172f2321f96cab76c1a38a4c584a194955390e"
-SRC_URI[const_format-0.2.36.sha256sum] = "4481a617ad9a412be3b97c5d403fef8ed023103368908b9c50af598ff467cc1e"
-SRC_URI[const_format_proc_macros-0.2.34.sha256sum] = "1d57c2eccfb16dbac1f4e61e206105db5820c9d26c3c472bc17c774259ef7744"
+SRC_URI[const_format-0.2.37.sha256sum] = "a3decb4d6965448659923544a634a0571ba44cede4e11ef15a5a317126840454"
+SRC_URI[const_format_proc_macros-0.2.37.sha256sum] = "941b570269a642506f08cb5b688c04bfa6cfd41a26f8bcdc49db8fd00c0ab659"
+SRC_URI[core_detect-1.0.0.sha256sum] = "7f8f80099a98041a3d1622845c271458a2d73e688351bf3cb999266764b81d48"
 SRC_URI[cpufeatures-0.2.17.sha256sum] = "59ed5838eebb26a2bb2e58f6d5b5316989ae9d08bab10e0e6d103e656d1b0280"
 SRC_URI[cpufeatures-0.3.1.sha256sum] = "5ca28b0ae3115b884660db4118d803791fd6756b6e88f39c0f3f7859060d7566"
-SRC_URI[crc32fast-1.5.1.sha256sum] = "8498c871161e1742aaa9d52551b2d6ebdd4c3d45a3be423e3728f33b955be550"
-SRC_URI[crossbeam-channel-0.5.16.sha256sum] = "d85363c37faeca707aef026efa9f3b34d077bce547e48f770770625c6013679e"
-SRC_URI[crossbeam-deque-0.8.7.sha256sum] = "5181e0de7b61eb03a81e347d6dd8797bae9da5146707b51077e2d71a54ec0ceb"
-SRC_URI[crossbeam-epoch-0.9.20.sha256sum] = "2d6914041f254d6e9176c01941b21115dcfb7089e55135a35411081bd106ef3f"
-SRC_URI[crossbeam-utils-0.8.22.sha256sum] = "61803da095bee82a81bb1a452ecc25d3b2f1416d1897eb86430c6159ef717c17"
+SRC_URI[crc32fast-1.5.4.sha256sum] = "5f97d3416d5337d15c4b0d78c8c91df922ca143f57ec20e2d1c188333047ef04"
+SRC_URI[crossbeam-channel-0.5.17.sha256sum] = "98b0cc327b5bc766e7fda9c9260cc0fa81b43a8e240440422dff70788e3f9ef1"
+SRC_URI[crossbeam-deque-0.8.8.sha256sum] = "622f3fc73690be383c7214310406f28a90e6edeadc3cea882f9d71e495b9711a"
+SRC_URI[crossbeam-epoch-0.9.21.sha256sum] = "dc74980687109a3b14c72fd458107bf0baa1da1a1a805e178d15501ba9b86d9d"
+SRC_URI[crossbeam-utils-0.8.23.sha256sum] = "a31eee39dddec8330830986fcd7625edb5a24ec90ea038215273bbc3adb08ac6"
 SRC_URI[crunchy-0.2.4.sha256sum] = "460fbee9c2c2f33933d720630a6a0bac33ba7053db5344fac858d4b8952d77d5"
 SRC_URI[crypto-common-0.2.2.sha256sum] = "ce6e4c961d6cd6c9a86db418387425e8bdeaf05b3c8bc1411e6dca4c252f1453"
 SRC_URI[dashmap-6.2.1.sha256sum] = "e6361d5c062261c78a176addb82d4c821ae42bed6089de0e12603cd25de2059c"
 SRC_URI[deelevate-0.2.0.sha256sum] = "1c7397f8c48906dd9b5afc75001368c979418e5dff5575998a831eb2319b424e"
-SRC_URI[defmt-0.3.100.sha256sum] = "f0963443817029b2024136fc4dd07a5107eb8f977eaf18fcd1fdeb11306b64ad"
-SRC_URI[defmt-1.1.1.sha256sum] = "e2953bfe4f93bbd20cc71198842756f77d161884c99ebbabc41d80231ded88d1"
-SRC_URI[defmt-macros-1.1.1.sha256sum] = "bad9c72e7ca2137e0dc3813245a0d282fd6daad32fd800af018306a9169b5fe8"
-SRC_URI[defmt-parser-1.0.0.sha256sum] = "10d60334b3b2e7c9d91ef8150abfb6fa4c1c39ebbcf4a81c2e346aad939fee3e"
-SRC_URI[deranged-0.5.8.sha256sum] = "7cd812cc2bc1d69d4764bd80df88b4317eaef9e773c75226407d9bc0876b211c"
+SRC_URI[defmt-0.3.101.sha256sum] = "4deef977660e373c458df605a913d4ab121db0ccd18d1ad6976dff7d37cddb53"
+SRC_URI[defmt-1.2.0.sha256sum] = "e4a0795ac740cb54d7b3775c9c17345f6aaecf884c01733b39d6017738e0e3e1"
+SRC_URI[defmt-macros-1.2.0.sha256sum] = "840bb056bd99c495c9188198a258ab787c79f306d864db3e6e8451442d6d8366"
+SRC_URI[defmt-parser-1.1.0.sha256sum] = "71958f69fb2de856c5dd51ac9377e986ca1aa5919f931bf5395a807277f889a0"
+SRC_URI[deranged-0.5.9.sha256sum] = "9e9de72ce2ad1f90dc62fa25f0f430ef85eb4b0d8fa0be4f30373bc40a21d28e"
 SRC_URI[digest-0.9.0.sha256sum] = "d3dd60d1080a57a05ab032377049e0591415d2b31afd7028356dbf3cc6dcb066"
 SRC_URI[digest-0.11.3.sha256sum] = "f1dd6dbb5841937940781866fa1281a1ff7bd3bf827091440879f9994983d5c2"
 SRC_URI[dirs-4.0.0.sha256sum] = "ca3aa72a6f96ea37bbc5aa912f6788242832f75369bdfdadcb0e38423f100059"
@@ -504,22 +499,18 @@ SRC_URI[dlv-list-0.5.2.sha256sum] = "442039f5147480ba31067cb00ada1adae6892028e40
 SRC_URI[downcast-0.11.0.sha256sum] = "1435fa1053d8b2fbbe9be7e97eca7f33d37b28409959813daefc1446a14247f1"
 SRC_URI[dunce-1.0.5.sha256sum] = "92773504d58c093f6de2459af4af33faa518c13451eb8f2b5698ed3d36e7c813"
 SRC_URI[dyn-clone-1.0.20.sha256sum] = "d0881ea181b1df73ff77ffaaf9c7544ecc11e82fba9b5f27b262a3c73a332555"
-SRC_URI[either-1.18.0.sha256sum] = "252afb9ae5eaa683babdc6a068b3f5726eb19e05070c731f9b2a23a7c3e8ed34"
+SRC_URI[either-1.19.0.sha256sum] = "0e9c71c2167ca323c882b99918929403426e2373ea17242ff5653e0d5e1058be"
 SRC_URI[encoding_rs-0.8.35.sha256sum] = "75030f3c4f45dafd7586dd6780965a8c7e8e285a5ecb86713e63a79c5b2766f3"
 SRC_URI[endi-1.1.1.sha256sum] = "66b7e2430c6dff6a955451e2cfc438f09cea1965a9d6f87f7e3b90decc014099"
-SRC_URI[enumflags2-0.7.12.sha256sum] = "1027f7680c853e056ebcec683615fb6fbbc07dbaa13b4d5d9442b146ded4ecef"
-SRC_URI[enumflags2_derive-0.7.12.sha256sum] = "67c78a4d8fdf9953a5c9d458f9efe940fd97a0cab0941c075a813ac594733827"
-SRC_URI[equivalent-1.0.2.sha256sum] = "877a4ace8713b0bcf2a4e7eec82529c029f1d0619886d18145fea96c3ffe5c0f"
+SRC_URI[equivalent-1.0.3.sha256sum] = "00d174d5400e5e8fd687ad1049e2f578285fa914201b1af7e8b112a4546bd826"
 SRC_URI[errno-0.2.8.sha256sum] = "f639046355ee4f37944e44f60642c6f3a7efa3cf6b78c78a0d989a8ce6c396a1"
 SRC_URI[errno-0.3.14.sha256sum] = "39cab71617ae0d63f51a36d69f866391735b51691dbda63cf6f96d042b63efeb"
 SRC_URI[errno-dragonfly-0.1.2.sha256sum] = "aa68f1b12764fab894d2755d2518754e71b4fd80ecfb822714a1206c2aab39bf"
-SRC_URI[event-listener-5.4.2.sha256sum] = "5a23add41df1562121a9393cb065eab5146a1242410f23a644851e90cfd669d2"
-SRC_URI[event-listener-strategy-0.5.4.sha256sum] = "8be9f3dfaaffdae2972880079a491a1a8bb7cbed0b8dd7a347f668b4150a3b93"
-SRC_URI[faster-hex-0.10.1.sha256sum] = "04839bdf9d8c10f66806fad16b852fc72aab80873aebc3cb69d85b4fa41543ed"
+SRC_URI[faster-hex-2.0.0.sha256sum] = "e4ede54fe330383a5de28c0a1f06668ff9dbf06c8094e1c5150c39488a5e911d"
 SRC_URI[fastrand-2.5.0.sha256sum] = "da7c62ceae207dd37ea5b845da6a0696c799f85e97da1ab5b7910be3c1c80223"
 SRC_URI[filedescriptor-0.8.3.sha256sum] = "e40758ed24c9b2eeb76c35fb0aebc66c626084edd827e07e1552279814c6682d"
 SRC_URI[filetime-0.2.29.sha256sum] = "5c287a33c7f0a620c38e641e7f60827713987b3c0f26e8ddc9462cc69cf75759"
-SRC_URI[find-msvc-tools-0.1.11.sha256sum] = "d45db016d36b838f563236e9193d0ee6ce38f3f68b6c94e914b4929c96bbb890"
+SRC_URI[find-msvc-tools-0.1.15.sha256sum] = "1c66915cc5391097de7a2b0b972e8505aa33c0df401fd3a6811dbdb32881ba48"
 SRC_URI[fnv-1.0.7.sha256sum] = "3f9eec918d3f24069decb9af1554cad7c880e2da24a9afd88aca000531ab82c1"
 SRC_URI[foldhash-0.2.0.sha256sum] = "77ce24cb58228fbb8aa041425bb1050850ac19177686ea6e0f41a70416f56fdb"
 SRC_URI[fragile-2.1.0.sha256sum] = "8878864ba14bb86e818a412bfd6f18f9eabd4ec0f008a28e8f7eb61db532fcf9"
@@ -528,73 +519,71 @@ SRC_URI[futures-io-0.3.34.sha256sum] = "53c0fa8157de1303bfffdaa1cc2a673bfffb6010
 SRC_URI[futures-lite-2.6.1.sha256sum] = "f78e10609fe0e0b3f4157ffab1876319b5b0db102a2c60dc4626306dc46b44ad"
 SRC_URI[futures-task-0.3.34.sha256sum] = "cd417de3d1d015fc3bfd2b1ea46dfc7bab72ef86f1cc7cc9c78e728b34a6d1fd"
 SRC_URI[futures-util-0.3.34.sha256sum] = "0d50a92467f8ba5dd6e3ee5d4bd04d73ab2e4e1c44474a0674821dfce14b79bc"
-SRC_URI[generic-array-0.14.7.sha256sum] = "85649ca51fd72272d7821adaf274ad91c288277713d9c18820d8499a7ff69e9a"
+SRC_URI[generic-array-0.14.9.sha256sum] = "4bb6743198531e02858aeaea5398fcc883e71851fcbcb5a2f773e2fb6cb1edf2"
 SRC_URI[getrandom-0.2.17.sha256sum] = "ff2abc00be7fca6ebc474524697ae276ad847ad0a6b3faa4bcb027e9a4614ad0"
 SRC_URI[getrandom-0.4.3.sha256sum] = "300e883d756b2e4ec94e02791f39b04b522276138852cfc41d9fb7e904106099"
-SRC_URI[gix-0.89.0.sha256sum] = "2156d2e07fc3afa7632a82bf3cb0db91f995645a2852f642105c9ac9b52e1cb2"
-SRC_URI[gix-actor-0.44.0.sha256sum] = "2127da41042965ed205568a52443465806944f71c8acd73f48ec94b8cd8e798e"
-SRC_URI[gix-attributes-0.37.0.sha256sum] = "0feca0b8919aba9f123b75de54062dd61eb37d2a2130f34be520da6ed8b8ef72"
-SRC_URI[gix-bitmap-0.6.0.sha256sum] = "408cb9e482e0dcc5fc481850556348dda6981ec054a4a8e81a8e1bbf84f85eef"
-SRC_URI[gix-chunk-0.10.0.sha256sum] = "626335faf30ed235744642c2309aa370683b8bb2757f1c22a807e274dff60074"
-SRC_URI[gix-command-0.12.0.sha256sum] = "ac560c05e19455016a4a94b33a77debe59aaed8783da32a73d31c9975947152e"
-SRC_URI[gix-commitgraph-0.41.0.sha256sum] = "dfede9936d4b789867c09722576aea4ceb0e3aacf962eef035ebab0686b41a80"
-SRC_URI[gix-config-0.62.0.sha256sum] = "65a9c000fa9a9154f22ffc8f8d74426e9300d759c2029e8701e2ba39d5d464ea"
-SRC_URI[gix-config-value-0.21.0.sha256sum] = "ab206c2fccfd35e0de7fb1b424997cfd42912062c66dae024e08a06e22d46674"
-SRC_URI[gix-date-0.18.0.sha256sum] = "0f7eeeecc599082f32b5ea6a8c4c734e38be9730e2c09e3fe2851bb4692393e9"
-SRC_URI[gix-diff-0.69.0.sha256sum] = "aa640963fdcbc6b4718e48593c3917f5ae764b59fb5a96313cb5a757246d041d"
-SRC_URI[gix-dir-0.31.0.sha256sum] = "84e916ef77f19161b738ae9913662bc36fed1e48256a943f40277b3a585841da"
-SRC_URI[gix-discover-0.57.0.sha256sum] = "a7d0f8fd2c7e4b458eb3081362d49b54bd0131d23ecd49be802085a11f0d3cee"
-SRC_URI[gix-error-0.5.0.sha256sum] = "aef6406003c4117d640329fe2c35386f4e137a628bb28d3f50209db159b48bc4"
-SRC_URI[gix-filter-0.36.0.sha256sum] = "9d8d932ee4043f7d77d15ee58d2be2bc95accea5dd1d77fd145de1b7c504551b"
-SRC_URI[gix-fs-0.24.0.sha256sum] = "44a05d043e670c055cd8b53d078562dc0bc1e322bff6b0376b407d37cf72dcc5"
-SRC_URI[gix-glob-0.29.0.sha256sum] = "7b0d03ab50fa841621031960679caf7fe94940968d9a0736d12a580f2c03e525"
-SRC_URI[gix-hash-0.28.0.sha256sum] = "40ca156064e378d8c657084365846cedb8dc498c6ea4500965a64d74f12af2be"
-SRC_URI[gix-hashtable-0.18.0.sha256sum] = "916cb6b2ec42ffaca624e7867bb382a4673015cb4ffcd7330b48085d02e4c615"
-SRC_URI[gix-ignore-0.24.0.sha256sum] = "cb1c93f60845d493a72fde38ae237498bc4e4464f45afa4af23e53f8295a3ba1"
-SRC_URI[gix-imara-diff-0.3.1.sha256sum] = "1c48eccd894bd15555b0346470e63491ded94aefe76b3fcb1052084b5a393238"
-SRC_URI[gix-index-0.57.0.sha256sum] = "fc6db8b20a3dba8836daf90b24199600bb27dcfce3a127ec24ae61e15a7c5b68"
-SRC_URI[gix-lock-26.0.0.sha256sum] = "4b2f7f5bd6b9fcd0b0dc58b0e6a708f3a47c3313876571dfe800c926c069aa5c"
-SRC_URI[gix-macros-0.2.0.sha256sum] = "f11f5429ca73cc3758c9f53af56a9fba100a8701c5b4bc30e29b8b0b15288991"
-SRC_URI[gix-note-0.3.0.sha256sum] = "bd364f8bdceaed9e7f3ae40f324b16e39f20e9c7e6a6a058f7c6ec66c3e6205c"
-SRC_URI[gix-object-0.66.0.sha256sum] = "f0e38f50177e211642af154f9a7f710b7a3a637e635f9b6adb9d51973b0f9209"
-SRC_URI[gix-odb-0.86.0.sha256sum] = "ca444f33f2140876ed6b5313c2b550b4af699008193c96f3bff5023afa9ef4ea"
-SRC_URI[gix-pack-0.76.0.sha256sum] = "bc5024cc503cd29461a705ae90b9eae772fa8f0e6fafc1c48513877dc374de05"
-SRC_URI[gix-packetline-0.24.0.sha256sum] = "830e51b227f6a925fe9308858ac91170dd00fa2880f5480fc81e8a4594fe2c35"
-SRC_URI[gix-parallel-0.50.0.sha256sum] = "e994cf1eec247ba4be7f9e7c0d58cc73f83eecb5fcb9feb595df5ba3d2078546"
-SRC_URI[gix-path-0.14.0.sha256sum] = "a6d563d4d0c975ed0df4e853f9ec962a2ba46633b1d324e1a5582541fcae0c6b"
-SRC_URI[gix-pathspec-0.22.0.sha256sum] = "3e3b7f03e516a8435d18c3cc2d446925940c81d409145ac21edb5a576f0625e4"
-SRC_URI[gix-protocol-0.67.0.sha256sum] = "832b5dc46a3c0a6f6fa8f8e571c11074add4b545c6789799ae6d6c36ae1a294e"
-SRC_URI[gix-quote-0.10.0.sha256sum] = "c7f92bc1b13c09e88388578e8aa1e987ec35f28fca158c13b1baa7ab1a85b124"
-SRC_URI[gix-ref-0.69.0.sha256sum] = "073bc0928e1f747823b1eaed94918119dacef4c616532bc3d17e5b7457863471"
-SRC_URI[gix-refspec-0.47.0.sha256sum] = "ccc7010dae0df2900aa77cc67f8aca042cd80e35938ccc179010d863b1d42a0c"
-SRC_URI[gix-revision-0.51.0.sha256sum] = "63210c1943b67fa700806c3c3486fc16a92b3ea871f5cf092340b8eec10a0ca1"
-SRC_URI[gix-revwalk-0.37.0.sha256sum] = "800479fbbf1e7f94f663e07943a91add5499343e7aac611a81e6a0460fd44af6"
-SRC_URI[gix-sec-0.16.0.sha256sum] = "5640f642a1b471616d48230b1def7ca743cb30903441ff84800cafbab3c0fddf"
-SRC_URI[gix-shallow-0.15.0.sha256sum] = "94bc0720a3d6b10f18e3ac382a7780bcfc4c6bee94a8b5857b8e4ec94c50d754"
-SRC_URI[gix-status-0.36.0.sha256sum] = "42d3174a9f3fb991cf25a7a609ab6c50f19baa7d5f8ce05a48c202f7db4ce3ba"
-SRC_URI[gix-submodule-0.36.0.sha256sum] = "6d945257bd0d624ca844a5a36c79d748df080f355b0ac92d68793875aa529a3f"
-SRC_URI[gix-tempfile-26.0.0.sha256sum] = "e9275c8ae0646d840ae0156d3f90d39b7beea6e31a398afb9ee72feb293a269c"
-SRC_URI[gix-trace-0.3.0.sha256sum] = "133f2de116104d637541831b6acb157898556d5eeec363ab2eb1c583adc6bb56"
-SRC_URI[gix-transport-0.61.0.sha256sum] = "2e43d6b0097ea9f2f266d5d6c43b8f615ed3da7c686ec8771cd17c1cb33cb0de"
-SRC_URI[gix-traverse-0.63.0.sha256sum] = "a668a6e7f7688e5a43eaf161f1471ffc559de1a5fd8471e861c64d59d1699e1e"
-SRC_URI[gix-url-0.40.0.sha256sum] = "04317dea7a5dd5253bbcab060c230f3de6a57d17cc9600c6cd7030bf4795b414"
-SRC_URI[gix-utils-0.5.0.sha256sum] = "830639b49e83df93de7803ff0031a6c82d2a395dec7c4a068e37e97b0ce61bca"
-SRC_URI[gix-validate-0.13.0.sha256sum] = "cbcd59cc52742468bc5c8a0e7123390d154f45e6cbd37461b0dcecdc681f2179"
-SRC_URI[gix-worktree-0.58.0.sha256sum] = "a285c0f6b41e504e8bb81ca3f861c4da00cb3d5ced3210a4591112f22da6d38f"
-SRC_URI[gix-worktree-stream-0.38.0.sha256sum] = "28d2789610e8179d4e0e8e51170a52a66483c103a8ad3c7db4d075b571856cb6"
-SRC_URI[gix-zlib-0.3.0.sha256sum] = "8c2edb206bf06f3c801f4f6789c696396171558ab9b4c7f1fe3ba4d39b00b0f4"
+SRC_URI[gix-0.91.0.sha256sum] = "c55489aa5c697624ae3841c75c5817bc08e87c3f44743d2b9621920e21a9a4c5"
+SRC_URI[gix-actor-0.45.0.sha256sum] = "bb0ca2b29b2b0c1f13d83434f9e4344a4b7fe0c59eeb104fa68e3bb6e62415e7"
+SRC_URI[gix-attributes-0.38.0.sha256sum] = "d036e63be361bc5ec653cbf41c8cef56313a518082b0730cc41bfefccafca66d"
+SRC_URI[gix-bitmap-0.6.2.sha256sum] = "9543567ee22142c81fdf75b2811160bec749a5b9f48665e4763f88b1789b8612"
+SRC_URI[gix-chunk-0.10.2.sha256sum] = "60cd5f0e47ffae98bad241ccbc031693765004fb4c2a419f7fda2963232af1e3"
+SRC_URI[gix-command-0.12.2.sha256sum] = "2986e78ebad43510ccd7dd18bd9f22e9afd52f2de791e2979b9c715bacb6f0a8"
+SRC_URI[gix-commitgraph-0.43.0.sha256sum] = "cf9c1d5c9411f84b5e61edff9190542bec56e56d7643dd282c6c8befc9d7e80c"
+SRC_URI[gix-config-0.63.0.sha256sum] = "f06d363f95262db002209d4603a53fd5464101d37b4387698d6045e4d06745ea"
+SRC_URI[gix-config-value-0.21.2.sha256sum] = "d7666081ef0ecc5e1dc54bc6ce16dac9d7b9490780f6c130393ef9e50c909d4a"
+SRC_URI[gix-date-0.19.0.sha256sum] = "b44e409b7d777f1c9288adb02462a6c713e4837a182a8126f70d68cf280042f0"
+SRC_URI[gix-diff-0.71.0.sha256sum] = "23c3d75df24ec51259717e7fe7dc6ec39137fdd26c663683447084c27b67e0fd"
+SRC_URI[gix-dir-0.33.0.sha256sum] = "f5b4e8eec61a38abda01405cdc2dc9ebb883f49bfc415cbed6eb93d8ac687ded"
+SRC_URI[gix-discover-0.58.0.sha256sum] = "cbcdeda976044272db7c6f57b8b987e2609825ea3a0ebbf1bde2053d88738ac0"
+SRC_URI[gix-encoding-0.1.0.sha256sum] = "9d1c46c06ae282ef913b650ed3d0003453bca0fffdbf0cc4d858c4682577f99f"
+SRC_URI[gix-error-0.5.3.sha256sum] = "50ad6c42fa50280f382026ff838a8afa7ab2ad83e92349cab4392972baae69cd"
+SRC_URI[gix-filter-0.37.0.sha256sum] = "3e0be902515f7d8039eda97acc917c9080065ba57b385291a949df68d66b6c71"
+SRC_URI[gix-fs-1.0.0.sha256sum] = "516aec0f136bdfb26420ced8e43e1d5b36b967cd94aa1c763036208f25b8e888"
+SRC_URI[gix-glob-0.30.0.sha256sum] = "48b4b3c2353cc9f9709a49d8c3b9c7a7a0188d43eeb756ac9a5a36bc397b013c"
+SRC_URI[gix-hash-0.29.0.sha256sum] = "2b6253d384423a2240f1098c2fefe11d44191c1668e94546f6f727f4afc6b8b3"
+SRC_URI[gix-hashtable-0.19.0.sha256sum] = "647aa884e63e533c8f5dc32ee7f47a3ed3bc268abdb6ba0312168c238899cde0"
+SRC_URI[gix-ignore-0.25.0.sha256sum] = "b71efa44b3ec875f5180f44c1051f22816778f0889e43a2a68c0f016231cf7f2"
+SRC_URI[gix-imara-diff-0.3.4.sha256sum] = "23347fa4a29a440eebf045d0bc21da465c0dc70434c2a4bcdfcc658f16c9e27e"
+SRC_URI[gix-index-0.59.0.sha256sum] = "0dd26a69f9f1dc3d41140472d1494cde938a34a5ace620c2945df99a4317b628"
+SRC_URI[gix-lock-27.0.0.sha256sum] = "9699276e6ce4321f42a648e6964615ac3e0c4efabf6644e8d7c044971817894d"
+SRC_URI[gix-macros-0.2.2.sha256sum] = "79ca2ec664aea06d549444f9cd35546dd1732b2ea188b48159cea4fbf2a05848"
+SRC_URI[gix-note-0.4.0.sha256sum] = "e6960a93c036a132802cc72824a8973327777ff291fdb16455db44cb18dcd1c5"
+SRC_URI[gix-object-0.67.0.sha256sum] = "902209f89e8f90fb347bb34eaf79b5bd0f4f1d998e7996bfa87cf7efb9b00cb8"
+SRC_URI[gix-odb-0.88.0.sha256sum] = "aa609d917320d748466e5be7f65243cdbb42f94eedc3d041d5ee3549d42c6c8e"
+SRC_URI[gix-pack-0.78.0.sha256sum] = "d73ec40dd101c3fd10f83037e354ee4ac200f81cd45c39e63d517d3fc03a186a"
+SRC_URI[gix-packetline-0.24.2.sha256sum] = "6e198121152a397ad1007e3334931b04b393fa17f6af34f17b33e376b15bf5ea"
+SRC_URI[gix-parallel-0.50.2.sha256sum] = "d3a5c86eeec0194a3444611b4762ba05cc5029408a617348b4f6a74a34c222cd"
+SRC_URI[gix-path-0.14.2.sha256sum] = "615e3ff75800c67022ec8065b67e0846420a88c5f484e6c4fd81c78472e4c77a"
+SRC_URI[gix-pathspec-0.23.0.sha256sum] = "22f8e8267083ef4bbf074fa7e6f289aa9bb8ff9bc296ac05dbb4c8bfa335ff5c"
+SRC_URI[gix-protocol-0.69.0.sha256sum] = "6faba99a4e1b831c6fe8500601cac3e8e167be548977adb800ab1cf709255253"
+SRC_URI[gix-quote-0.10.2.sha256sum] = "5069a7ec021bb47abe9f12dcc075d292e8cf4a9dff5fffd38595b39c6b419aaa"
+SRC_URI[gix-ref-0.70.0.sha256sum] = "f83eab15f4e13abd04d85b9e1e90f42d6590bdac03e1c2fa244423549b93bee7"
+SRC_URI[gix-refspec-0.48.0.sha256sum] = "08952887f08278177edb42d7a6ee0d8f6dbdcca70bf8a2cf4403d4fdfa3d6a25"
+SRC_URI[gix-revision-0.53.0.sha256sum] = "95fc3aab116a365eda6ceca976933f6883bed16ea6c578c367b7699dbb8a63b3"
+SRC_URI[gix-revwalk-0.39.0.sha256sum] = "a076d96d648ef96da59488ecd73b00c9ced978df4b5d579d3c2876e4a249ee96"
+SRC_URI[gix-sec-0.17.0.sha256sum] = "7a5b38f169ca1d20c255d7e25d2d043bcf68765f30ba5ff7f6672af98284f528"
+SRC_URI[gix-shallow-0.16.0.sha256sum] = "cc2e70667c3ef18153751b45636c34f6927358974bf0d6b909789ab53c724e1a"
+SRC_URI[gix-status-0.38.0.sha256sum] = "7a18285b7f0da9b951dc07039f1baee038f593de30aa85ac8de9d4a4894516a8"
+SRC_URI[gix-submodule-0.37.0.sha256sum] = "054540f0a5735dad94e5e311e7dabeddeb944e95e6b3fe6f3436c50bb82f3190"
+SRC_URI[gix-tempfile-27.0.0.sha256sum] = "2f8d5e0ff49e478166c5dfb46389f30ad143aea8735da32e554079e03b4de142"
+SRC_URI[gix-trace-0.3.2.sha256sum] = "1c96f84d731a96780e6a7ad5ee70b4ecc398499946b62617945fbaeb6ab878f8"
+SRC_URI[gix-transport-0.63.0.sha256sum] = "ca5b6ec3375166c8693d0768198106cfc241e67433b06de8736b025c5997241c"
+SRC_URI[gix-traverse-0.65.0.sha256sum] = "6add38e8233db45018e85ee540775fe6c26bbae16ca850aa96799364575826e9"
+SRC_URI[gix-url-0.41.0.sha256sum] = "6c70991bc97388e98cba88fe98adb270fbd9bd1724c68836e58556d593829197"
+SRC_URI[gix-utils-0.5.3.sha256sum] = "b5e6d46894c7a4fd9c5e26d233a0fa836002ba0af9a11aef58923d317c486e10"
+SRC_URI[gix-validate-0.13.2.sha256sum] = "5d6f293fd8abd9bd9bc1e0a23541f73607e932b5a2bde2246320da38edde5726"
+SRC_URI[gix-worktree-0.60.0.sha256sum] = "e807850d480b352b7eff5b6671eb51e41bb1a879e46add941a18b52a8a9671a8"
+SRC_URI[gix-worktree-stream-0.40.0.sha256sum] = "e5a4062dc780f7fad657ecf30c0fd5c4b7e555929b967345a8ba0f4a81e29ec0"
+SRC_URI[gix-zlib-0.4.1.sha256sum] = "81a49a8b263d2a140f1c178ff93375b8d4cc7b1d3252cd87ce1ca88bce62b9b9"
 SRC_URI[guess_host_triple-0.1.5.sha256sum] = "66ee077a175fc45cc3232e1654d43a2f696fbe5ea843bffe24adae90f9461ff4"
-SRC_URI[hash32-0.3.1.sha256sum] = "47d60b12902ba28e2730cd37e95b8c9223af2808df9e902d4df49588d1470606"
 SRC_URI[hashbrown-0.14.5.sha256sum] = "e5274423e17b7c9fc20b6e7e208532f9b19825d82dfd615708b70edd83df41f1"
 SRC_URI[hashbrown-0.16.1.sha256sum] = "841d1cc9bed7f9236f321df977030373f4a4163ae1a7dbfe1a51a2c1a51d9100"
 SRC_URI[hashbrown-0.17.1.sha256sum] = "ed5909b6e89a2db4456e54cd5f673791d7eca6732202bbf2a9cc504fe2f9b84a"
-SRC_URI[hashlink-0.12.1.sha256sum] = "32069d97bb81e38fa67eab65e3393bf804bb85969f2bc06bf13f64aef5aba248"
-SRC_URI[heapless-0.8.0.sha256sum] = "0bfb9eb618601c89945a70e254898da93b13be0388091d42117462b265bb3fad"
+SRC_URI[hashlink-0.12.2.sha256sum] = "a596f1b20ed2cc5ecac41a164aaebc7258057060f06c0cf7a2ba3991ee7990fb"
 SRC_URI[heck-0.5.0.sha256sum] = "2304e00983f87ffb38b55b444b5e3b60a884b5d30c0fca7d82fe33449bbe55ea"
-SRC_URI[hermit-abi-0.5.2.sha256sum] = "fc0fef456e4baa96da950455cd02c081ca953b141298e41db3fc7e36b1da849c"
 SRC_URI[hex-0.4.3.sha256sum] = "7f24254aa9a54b5c858eaee2f5bccdb46aaf0e486a595ed5fd8f86ba55232a70"
 SRC_URI[home-0.5.12.sha256sum] = "cc627f471c528ff0c4a49e1d5e60450c8f6461dd6d10ba9dcd3a61d3dff7728d"
-SRC_URI[hybrid-array-0.4.14.sha256sum] = "707114b52a152fa7bdb290cd7cd5912d9467273b6d74e21b8d81aca1f8533f6b"
+SRC_URI[hybrid-array-0.4.15.sha256sum] = "27f864f10dfb56725ce5ce5472bc52252c8f93a4ab86327122cebf62c5f59a17"
 SRC_URI[indexmap-2.14.2.sha256sum] = "cc4e190f5d26ca7051642629da2c52fc03bde85a03197c99408dcd291734c855"
 SRC_URI[is-docker-0.2.0.sha256sum] = "928bae27f42bc99b60d9ac7334e3a21d10ad8f1835a4e12ec3ec0464765ed1b3"
 SRC_URI[is-wsl-0.4.0.sha256sum] = "173609498df190136aa7dea1a91db051746d339e18476eed5ca40521f02d7aa5"
@@ -602,43 +591,51 @@ SRC_URI[is_debug-1.1.0.sha256sum] = "1fe266d2e243c931d8190177f20bf7f24eed45e96f3
 SRC_URI[is_terminal_polyfill-1.70.2.sha256sum] = "a6cb138bb79a146c1bd460005623e142ef0181e3d0219cb493e02f7d08a35695"
 SRC_URI[itertools-0.15.0.sha256sum] = "8b4baf93f58d4425749ca49a51c50ebab072c5df6994d08fed93541c331481dc"
 SRC_URI[itoa-1.0.18.sha256sum] = "8f42a60cbdf9a97f5d2305f08a87dc4e09308d1276d28c869c684d7777685682"
-SRC_URI[jiff-0.2.38.sha256sum] = "b2b005715dcbeb0089a3c0dab99f2ff1cc3b2525323552703d648585d342a383"
-SRC_URI[jiff-core-0.1.0.sha256sum] = "7feca88439efe53da3754500c1851dedf3cb36c524dd5cf8225cc0794de95d09"
-SRC_URI[jiff-static-0.2.38.sha256sum] = "2cc9817253cf7c7ee4684451bd327e88d6f3658014e54a29198625590650695c"
-SRC_URI[jiff-tzdb-0.1.8.sha256sum] = "142bd39932ad231f10513df9ab62661fead8719872150b7ad02a2df79f4e141e"
+SRC_URI[jiff-0.2.46.sha256sum] = "175dc66334db3b9ab9985bf8b61cfed50dc16d20964bb47f9e479adcae984a7f"
+SRC_URI[jiff-1.1.0.sha256sum] = "379ed44bd4e16d3926160e2b3a78b79ca0952ef5c037f124f554842ba272ef92"
+SRC_URI[jiff-core-0.1.8.sha256sum] = "e599b80292e597019b8b3e392de3f4bea2959ddfb8c7dff60e035e9e311a2c1b"
+SRC_URI[jiff-core-1.1.0.sha256sum] = "0df46fc314b4f458aee614afcd8676ed6cb3637413aa359d47d2646cbc038b79"
+SRC_URI[jiff-static-0.2.46.sha256sum] = "c7b1af7547d47354bc438d797e3854601bde8f8d185780c5ba4ab27afa54f1ba"
+SRC_URI[jiff-static-1.1.0.sha256sum] = "27b729c549d3efb5855b3c80b0ee8ee1850d56330a127382fe2760965741c1f3"
+SRC_URI[jiff-tzdb-0.1.9.sha256sum] = "fa8377070c6bae868759445e5a77f66d84f0b72f3a054bfb00e6d038b8282da7"
+SRC_URI[jiff-tzdb-1.0.0.sha256sum] = "12e71a1b68a875a44a33bb7a1dd84392cb77145a3367a552a3cfe6a4f5cf3afc"
 SRC_URI[jiff-tzdb-platform-0.1.3.sha256sum] = "875a5a69ac2bab1a891711cf5eccbec1ce0341ea805560dcd90b7a2e925132e8"
-SRC_URI[js-sys-0.3.104.sha256sum] = "0e0c1080212aad755ea003d18543e8768dd432c48819efd73a7bf1e39b7a5a3a"
+SRC_URI[jiff-tzdb-platform-1.0.0.sha256sum] = "dc65b284afcfa8f6cf189c7274c805505314a7ab975c60e1f548bff56525420e"
+SRC_URI[js-sys-0.3.107.sha256sum] = "8dc09d2154098bbf4ef54eab6b117a3c24cbbffe94046b16ee6d6d4510584d3a"
 SRC_URI[jsonc-parser-0.34.0.sha256sum] = "0ecded084f9b9a718d39668a42657c32253663d1f6afb3fbb9134f0305f73f48"
 SRC_URI[konst-0.2.20.sha256sum] = "128133ed7824fcd73d6e7b17957c5eb7bacb885649bd8c69708b2331a10bcefb"
 SRC_URI[konst_macro_rules-0.2.19.sha256sum] = "a4933f3f57a8e9d9da04db23fb153356ecaf00cbd14aee46279c33dc80925c37"
 SRC_URI[kstat-rs-0.2.5.sha256sum] = "52d0786643a0b49f595bd1fc81e1c1aa7bad8555bc820c6892f4d28cb20cf210"
-SRC_URI[lazy_static-1.5.0.sha256sum] = "bbd2bcb4c963f2ddae06a2efc7e9f3591312473c50c6685e1f298068316e66fe"
+SRC_URI[lazy_static-1.5.1.sha256sum] = "20870f649af7073d53e38067b2a84312175d56ea15217e1b15bc83506ec50afb"
 SRC_URI[lazycell-1.3.0.sha256sum] = "830d08ce1d1d941e6b30645f1a0eb5643013d835ce3779a5fc208261dbe10f55"
-SRC_URI[libc-0.2.189.sha256sum] = "3eaf3ede3fee6db1a4c2ee091bf8a8b4dccdc6d17f656fb07896ee72867612f2"
-SRC_URI[libredox-0.1.21.sha256sum] = "d7955dfc218a8afb29dfeffd540e3a6e96baeb94fe7138228dd7cc6937fbbf96"
+SRC_URI[libc-0.2.191.sha256sum] = "65cd87c9a6d60536580b316ad985726104730a5151c99845f2490428ef91240a"
+SRC_URI[libredox-0.1.25.sha256sum] = "61ff90caf6077a803a240f62fdbe88645a890bbca49ef8174c3cb0404362171d"
 SRC_URI[linux-raw-sys-0.12.1.sha256sum] = "32a66949e030da00e8c7d4434b251670a91556f4144941d37452769c25d58a53"
 SRC_URI[lock_api-0.4.14.sha256sum] = "224399e74b87b5f3557511d98dff8b14089b3dadafcab6bb93eab67d3aace965"
-SRC_URI[log-0.4.34.sha256sum] = "f9f8bd3e56ce4dfc153cf470fffbfa98c7620958b312ca5c3a4b8d5181fd13c6"
+SRC_URI[lock_api-0.5.0.sha256sum] = "65d91b22da179613dcf4d6ec8349563f52a363f6849e03b00dd0a185ec4a59af"
+SRC_URI[log-0.4.35.sha256sum] = "5d15f86d12da44cd8d4ec3c73984537eb7f4cadcb9776a575a0a8a05ca11005c"
 SRC_URI[mac-notification-sys-0.6.15.sha256sum] = "fd604973958ddcc11b561193c0fb96ba146506ef2f231ef2e7c35fd2cbc9beca"
 SRC_URI[mach2-0.6.0.sha256sum] = "dae608c151f68243f2b000364e1f7b186d9c29845f7d2d85bd31b9ad77ad552b"
+SRC_URI[mach2-0.7.0.sha256sum] = "b0d28e293f2b8c9d2b2d1c0193bd3c1cbdc0d2cf396888dc01162f7cf9d6c3f3"
 SRC_URI[memchr-2.8.3.sha256sum] = "cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98"
-SRC_URI[memmap2-0.9.11.sha256sum] = "d1219ed1b7f229ee7104d281dd01d6802fe28bb6e95d292942c4daacdeb798c0"
+SRC_URI[memmap2-0.9.12.sha256sum] = "6b0ca1155a9ecc25aa12e8313a119f32edf0255fea2f44839c4ac0a12b2ac157"
 SRC_URI[memmem-0.1.1.sha256sum] = "a64a92489e2744ce060c349162be1c5f33c6969234104dbd99ddb5feb08b8c15"
 SRC_URI[memoffset-0.9.1.sha256sum] = "488016bfae457b036d996092f6cb448677611ce4449e970ceaf42695203f218a"
 SRC_URI[minimal-lexical-0.2.1.sha256sum] = "68354c5c6bd36d73ff3feceb05efa59b6acb7626617f4962be322a825e61f79a"
 SRC_URI[mockall-0.15.0.sha256sum] = "1a6ceddfe3ce334925e96bf420fdb2dcee5bed6c632a168ece622676dadeaf8a"
 SRC_URI[mockall_derive-0.15.0.sha256sum] = "9cfe16fbe8a314aeec0b861ac24e60b1e123e97634bab045475b9d6a18416fd8"
 SRC_URI[nix-0.31.3.sha256sum] = "cf20d2fde8ff38632c426f1165ed7436270b44f199fc55284c38276f9db47c3d"
+SRC_URI[nix-0.32.0.sha256sum] = "77730ed34f01f4990cb2ea67fec715ecebc6fab9a6396cf83c5529b13f581bdc"
 SRC_URI[nom-5.1.3.sha256sum] = "08959a387a676302eebf4ddbcbc611da04285579f76f88ee0506c63b1a61dd4b"
 SRC_URI[nom-7.1.3.sha256sum] = "d273983c5a657a70a3e8f2a01329822f3b8c8172b73826411a55751e404a0a4a"
 SRC_URI[nom-8.0.0.sha256sum] = "df9761775871bdef83bee530e60050f7e54b1105350d6884eb0fb4f46c2f9405"
 SRC_URI[nonempty-0.12.0.sha256sum] = "9737e026353e5cd0736f98eddae28665118eb6f6600902a7f50db585621fecb6"
-SRC_URI[notify-rust-4.18.2.sha256sum] = "4587364a9a0074333429b3df75a30a205340c56a536ca3eb6ca0e59b87bbf8af"
+SRC_URI[notify-rust-4.19.0.sha256sum] = "57da5b5d3b7809bf71858da5a2818c3404ca4688c02c8abecdda0fcdec235df3"
 SRC_URI[nu-ansi-term-0.50.3.sha256sum] = "7957b9740744892f114936ab4a57b3f487491bbeafaf8083688b16841a4240e5"
 SRC_URI[num-conv-0.2.2.sha256sum] = "521739c6d2bac4aa25192232afe6841231376b2b26d4d9fae5ecf8ca5772e441"
 SRC_URI[num-derive-0.3.3.sha256sum] = "876a53fff98e03a936a674b29568b0e605f06b29372c2489ff4de23f1949743d"
 SRC_URI[num-traits-0.2.19.sha256sum] = "071dfc062690e90b734c0b2273ce72ad0ffa95f0c74596bc250dcfd960262841"
-SRC_URI[objc2-0.6.4.sha256sum] = "3a12a8ed07aefc768292f076dc3ac8c48f3781c8f2d5851dd3d98950e8c5a89f"
+SRC_URI[objc2-0.6.5.sha256sum] = "08849bbd4767dfae9457696856ae1c84fe4e0281bbe4a7abff2d0e06fb7981f8"
 SRC_URI[objc2-cloud-kit-0.3.2.sha256sum] = "73ad74d880bb43877038da939b7427bba67e9dd42004a18b809ba7d87cee241c"
 SRC_URI[objc2-core-data-0.3.2.sha256sum] = "0b402a653efbb5e82ce4df10683b6b28027616a2715e90009947d50b8dd298fa"
 SRC_URI[objc2-core-foundation-0.3.2.sha256sum] = "2a180dd8642fa45cdb7dd721cd4c11b1cadd4929ce112ebd8b9f5803cc79d536"
@@ -654,10 +651,11 @@ SRC_URI[objc2-quartz-core-0.3.2.sha256sum] = "96c1358452b371bf9f104e21ec536d37a6
 SRC_URI[objc2-system-configuration-0.3.2.sha256sum] = "7216bd11cbda54ccabcab84d523dc93b858ec75ecfb3a7d89513fa22464da396"
 SRC_URI[objc2-ui-kit-0.3.2.sha256sum] = "d87d638e33c06f577498cbcc50491496a3ed4246998a7fbba7ccb98b1e7eab22"
 SRC_URI[objc2-user-notifications-0.3.2.sha256sum] = "9df9128cbbfef73cda168416ccf7f837b62737d748333bfe9ab71c245d76613e"
+SRC_URI[object-0.39.1.sha256sum] = "2e5a6c098c7a3b6547378093f5cc30bc54fd361ce711e05293a5cc589562739b"
 SRC_URI[once_cell-1.21.4.sha256sum] = "9f7c3e4beb33f85d45ae3e3a1792185706c8e16d043238c593331cc7cd313b50"
 SRC_URI[once_cell_polyfill-1.70.2.sha256sum] = "384b8ab6d37215f3c5301a95a4accb5d64aa607f1fcb26a11b5303878451b4fe"
 SRC_URI[opaque-debug-0.3.1.sha256sum] = "c08d65885ee38876c4f86fa503fb49d7b507c2b62552df7c70b2fce627e06381"
-SRC_URI[open-5.4.4.sha256sum] = "aa576c76302b7b808eecc68061e67336c47833ef9d22caa74dda10fa9675eebc"
+SRC_URI[open-5.4.5.sha256sum] = "8d8c8b8e725ad26404d6896eb2f064294a0a7b4f1d9120210d85544684c4ca95"
 SRC_URI[option-ext-0.2.0.sha256sum] = "04744f49eae99ab78e0d5c0b603ab218f515ea8cfe5a456d7629ad883a3b6e7d"
 SRC_URI[ordered-float-2.10.1.sha256sum] = "68f19d67e5a2795c94e73e0bb1cc1a7edeb2e28efd39e2e1c9b7a40c1108b11c"
 SRC_URI[ordered-multimap-0.7.3.sha256sum] = "49203cdcae0030493bad186b28da2fa25645fa276a51b6fec8010d281e02ef79"
@@ -665,55 +663,57 @@ SRC_URI[ordered-stream-0.2.0.sha256sum] = "9aa2b01e1d916879f73a53d01d1d6cee68adb
 SRC_URI[os_info-3.15.0.sha256sum] = "9cf20a545b305cf1da722b236b5155c9bb35f1d5ceb28c048bd96ca842f41b5b"
 SRC_URI[parking-2.2.1.sha256sum] = "f38d5652c16fde515bb1ecef450ab0f6a219d619a7274976324d5e377f7dceba"
 SRC_URI[parking_lot-0.12.5.sha256sum] = "93857453250e3077bd71ff98b6a65ea6621a19bb0f559a85248955ac12c45a1a"
+SRC_URI[parking_lot-0.13.0.sha256sum] = "a9cf937ca4e1d0b7578784559063422fc39ae7c5a00f02471f2614d5486fd226"
 SRC_URI[parking_lot_core-0.9.12.sha256sum] = "2621685985a2ebf1c516881c026032ac7deafcda1a2c9b7850dc81e3dfcb64c1"
+SRC_URI[parking_lot_core-0.10.0.sha256sum] = "9cfff060068cc18aa7815010fcaf80c68c7fb9e85fc7f5c0f9bf142c21d19826"
 SRC_URI[path-slash-0.2.1.sha256sum] = "1e91099d4268b0e11973f036e885d652fb0b21fedcf69738c627f94db6a44f42"
 SRC_URI[pathsearch-0.2.0.sha256sum] = "da983bc5e582ab17179c190b4b66c7d76c5943a69c6d34df2a2b6bf8a2977b05"
 SRC_URI[percent-encoding-2.3.2.sha256sum] = "9b4f627cb1b25917193a259e49bdad08f671f8d9708acfd5fe0a8c1455d87220"
-SRC_URI[pest-2.9.3.sha256sum] = "b568374ba38b33a6c627141f891faf16902b08d2db26b8ede1bcb0a15b1919fa"
-SRC_URI[pest_derive-2.9.3.sha256sum] = "b66e184b924cebaaff20ab2256ca52f12332d528a39aa76553b5d96f92aacf7f"
-SRC_URI[pest_generator-2.9.3.sha256sum] = "a87478d267e4de54a626af9754f2f0f58e927aac6ed0575fe89bc05ad6851694"
-SRC_URI[pest_meta-2.9.3.sha256sum] = "4f986f248b4241ac359b831f6139aaa34e03b08a37b6caf7e201a33f95c869e1"
+SRC_URI[pest-2.9.7.sha256sum] = "44cf434b793f79ab490e99ae3b2f9acce4ef02cdac3eee541a69de78c1aadd7c"
+SRC_URI[pest_derive-2.9.7.sha256sum] = "082f5f21b49230a02b9ee78a8a39d5771fd0ed6dc4d88ecc9fd583cb781e5751"
+SRC_URI[pest_generator-2.9.7.sha256sum] = "5e4725db179c5bc5ea719d3312ce518f4b70d368139d630f4c9309d9117a3ac1"
+SRC_URI[pest_meta-2.9.7.sha256sum] = "8363b5d48f0960fc3db68b1c8aa0bdc1a370d465a8c74287172ed5093a4cf293"
+SRC_URI[pest_stack_guard-1.0.1.sha256sum] = "9ac6154fd4418b8f0b82532c59c26f303f9ca59a64c883e8ce3971fd82733439"
 SRC_URI[phf-0.11.3.sha256sum] = "1fd6780a80ae0c52cc120a26a1a42c1ae51b247a253e4e06113d23d2c2edd078"
 SRC_URI[phf_codegen-0.11.3.sha256sum] = "aef8048c789fa5e851558d709946d6d79a8ff88c0440c587967f8e94bfb1216a"
 SRC_URI[phf_generator-0.11.3.sha256sum] = "3c80231409c20246a13fddb31776fb942c38553c51e871f8cbd687a4cfb5843d"
 SRC_URI[phf_shared-0.11.3.sha256sum] = "67eabc2ef2a60eb7faa00097bd1ffdb5bd28e62bf39990626a582201b7a754e5"
 SRC_URI[pin-project-lite-0.2.17.sha256sum] = "a89322df9ebe1c1578d689c92318e070967d1042b512afbe49518723f4e6d5cd"
-SRC_URI[piper-0.2.5.sha256sum] = "c835479a4443ded371d6c535cbfd8d31ad92c5d23ae9770a61bc155e4992a3c1"
-SRC_URI[plist-1.10.0.sha256sum] = "7da1d65da6dd5d1e44199ac0f58712d241c0f439f80adea8924d832384087f85"
-SRC_URI[polling-3.11.0.sha256sum] = "5d0e4f59085d47d8241c88ead0f274e8a0cb551f3625263c05eb8dd897c34218"
+SRC_URI[plist-1.10.3.sha256sum] = "327a4cb2ad49dc48adfdc9da89e22c64d488b508c67a044d71ba729e4521a285"
 SRC_URI[portable-atomic-1.15.0.sha256sum] = "05c8b63e8d9609db387f0324918f81d68fe27748f084ef092fb35954d0539a85"
-SRC_URI[portable-atomic-util-0.2.7.sha256sum] = "c2a106d1259c23fac8e543272398ae0e3c0b8d33c88ed73d0cc71b0f1d902618"
-SRC_URI[powerfmt-0.2.0.sha256sum] = "439ee305def115ba05938db6eb1644ff94165c5ab5e9420d1c1bcedbba909391"
+SRC_URI[portable-atomic-util-0.2.8.sha256sum] = "10ab3eb7f3becc3a1cbc4f2c6f20267996cfc1a6467a873763411b136a122715"
+SRC_URI[powerfmt-0.2.1.sha256sum] = "4a6394b9e965e73d0a289ee54f589087e2c676aedf60885baf52c76b771e4958"
 SRC_URI[ppv-lite86-0.2.21.sha256sum] = "85eae3c4ed2f50dcfe72643da4befc30deadb458a9b590d720cde2f2b1e97da9"
 SRC_URI[predicates-3.1.4.sha256sum] = "ada8f2932f28a27ee7b70dd6c1c39ea0675c55a36879ab92f3a715eaa1e63cfe"
 SRC_URI[predicates-core-1.0.10.sha256sum] = "cad38746f3166b4031b1a0d39ad9f954dd291e7854fcc0eed52ee41a0b50d144"
 SRC_URI[predicates-tree-1.0.13.sha256sum] = "d0de1b847b39c8131db0467e9df1ff60e6d0562ab8e9a16e568ad0fdb372e2f2"
-SRC_URI[proc-macro-crate-3.5.0.sha256sum] = "e67ba7e9b2b56446f1d419b1d807906278ffa1a658a8a5d8a39dcb1f5a78614f"
 SRC_URI[proc-macro2-1.0.107.sha256sum] = "985e7ec9bb745e6ce6535b544d84d6cd6f7ad8bd711c398938ae983b91a766d9"
 SRC_URI[process_control-5.2.0.sha256sum] = "21ed1a985a1edcf511a65a9927151fab108e72206a2ee3c62f8946ab73dfc33d"
 SRC_URI[prodash-31.0.1.sha256sum] = "cf52d87428247c5aa3760ac8e7d8b13ec7b3579b955a8c3f311668b6860acba5"
-SRC_URI[psm-0.1.24.sha256sum] = "200b9ff220857e53e184257720a14553b2f4aa02577d2ed9842d45d4b9654810"
-SRC_URI[quick-xml-0.41.0.sha256sum] = "e660451e55124f798a69a5af3f49ccfbefbd41910eefd25caf2393e1f3473ec1"
+SRC_URI[proptest-1.12.0.sha256sum] = "b8530004ccb15eae51c7e40009fbe317f341f804db54dc033eec1c50be28cfa0"
+SRC_URI[psm-0.1.32.sha256sum] = "4dcd034599e63b970727f70d79e02d62390a4a84f7c6b827c27c46d5ac3fa622"
 SRC_URI[quick-xml-0.42.0.sha256sum] = "41b1177fdf999d2321d3fb46ff47159d9c1fb9ad66a4879f8c50a0b504615e9b"
 SRC_URI[quote-1.0.47.sha256sum] = "1fbf4db142a473a8d80c26bbf18454ed458bf8d26c8219c331daecfdbd079001"
 SRC_URI[r-efi-6.0.0.sha256sum] = "f8dcc9c7d52a811697d2151c701e0d08956f92b0e24136cf4cf27b57a6a0d9bf"
 SRC_URI[rand-0.8.8.sha256sum] = "e058c7de0b26af77780c769414d6257830bb240f3c38477dbc2c16e5f54d6d4c"
-SRC_URI[rand-0.10.3.sha256sum] = "65c9fb96cbc91e3478eaae79a69fcd3f1ae4ad052e471fe6732fff548984b4af"
+SRC_URI[rand-0.10.4.sha256sum] = "8f6fa277c67e6ea590466f04c3fe82cb509f0864fe470643e5570de9514a9b11"
 SRC_URI[rand_chacha-0.3.1.sha256sum] = "e6c10a63a0fa32252be49d21e7709d4d4baf8d231c2dbce1eaa8141b9b127d88"
 SRC_URI[rand_core-0.6.4.sha256sum] = "ec0be4795e2f6a28069bec0b5ff3e2ac9bafc99e6a9a7dc3547996c5c816922c"
 SRC_URI[rand_core-0.10.1.sha256sum] = "63b8176103e19a2643978565ca18b50549f6101881c443590420e4dc998a3c69"
+SRC_URI[rand_xorshift-0.5.0.sha256sum] = "60aa6af80be32871323012e02e6e65f8a7cc7890931ae421d217ad8fe0df2ccf"
 SRC_URI[rayon-1.12.0.sha256sum] = "fb39b166781f92d482534ef4b4b1b2568f42613b53e5b6c160e24cfbfa30926d"
 SRC_URI[rayon-core-1.13.0.sha256sum] = "22e18b0f0062d30d4230b2e85ff77fdfe4326feb054b9783a3460d8435c8ab91"
 SRC_URI[redox_syscall-0.5.18.sha256sum] = "ed2bf2547551a7053d6fdfafda3f938979645c44812fbfcda098faae3f1a362d"
+SRC_URI[redox_syscall-0.9.5.sha256sum] = "580c875845b41ecb1564ad1ae4703044cef774145e3d7a94dc2b3fa7c97868fd"
 SRC_URI[redox_users-0.4.6.sha256sum] = "ba009ff324d1fc1b900bd1fdb31564febe58a8ccc8a6fdbb93b543d33b13ca43"
-SRC_URI[redox_users-0.5.2.sha256sum] = "a4e608c6638b9c18977b00b475ac1f28d14e84b27d8d42f70e0bf1e3dec127ac"
+SRC_URI[redox_users-0.5.3.sha256sum] = "60dc65c0ff1a7ae1294b0c67b9f14baf70b644404010370171787bfac1038fc0"
 SRC_URI[ref-cast-1.0.27.sha256sum] = "7e440fb4e4b4147295338efb76001ab9e4efc0e5839df2c47fc5ac2381d365c3"
 SRC_URI[ref-cast-impl-1.0.27.sha256sum] = "92ecd8964f8453721699a1ed72037b0db49ce2f5a5138486ee89bed6f67cdf3a"
-SRC_URI[regex-1.13.1.sha256sum] = "f020237b6c8eed93db2e2cb53c00c60a8e1bc73da7d073199a1180401450218d"
-SRC_URI[regex-automata-0.4.18.sha256sum] = "ad8553b9b26413251cbf30e620595c7a41b3887f03da04579c0e6b0d6a06b4b2"
-SRC_URI[regex-syntax-0.8.11.sha256sum] = "d6f6ff9a378485b298a5286656da665ba74413d36db0979633275d2e708145d4"
+SRC_URI[regex-1.13.2.sha256sum] = "9807af0e638c12e753aa1b4e601791bf2a8f71274023c8bbeec12fc149950857"
+SRC_URI[regex-automata-0.4.19.sha256sum] = "41d60ef07df457506a0a1a2073112eb4aae5733dbd2813c3da77d1b0fd441158"
+SRC_URI[regex-syntax-0.8.12.sha256sum] = "d902046e6a28a1e4c3cab97258a0ce11e994903f01c2d97a9447a0b3df85f4f6"
 SRC_URI[rust-ini-0.21.3.sha256sum] = "796e8d2b6696392a43bea58116b667fb4c29727dc5abd27d6acf338bb4f688c7"
-SRC_URI[rustix-1.1.4.sha256sum] = "b6fe4565b9518b83ef4f91bb47ce29620ca828bd32cb7e408f0062e9930ba190"
+SRC_URI[rustix-1.1.6.sha256sum] = "e5e76742e5294153d4dde1207dbec5bdd81eef6fabdc0d2118babadabfd858aa"
 SRC_URI[rustversion-1.0.23.sha256sum] = "cf54715a573b99ac80df0bc206da022bcd442c974952c7b9720069370852e21f"
 SRC_URI[same-file-1.0.6.sha256sum] = "93fc1dc3aaa9bfed95e02e6eadabb4baf7e3078b0bd1b4d7b6b0b68378900502"
 SRC_URI[schemars-1.2.3.sha256sum] = "ab508826f74a77ca9d5aba6ff19b522583ee3eaf28a19384ff3d0e5835fadf6e"
@@ -728,11 +728,11 @@ SRC_URI[serde_derive-1.0.229.sha256sum] = "e7a5d71263a5a7d47b41f6b3f06ba276f10cc
 SRC_URI[serde_derive_internals-0.30.0.sha256sum] = "f852137cce035d6a4df67ccce505ff6b3e9fd3a10e3e52b24dc71e650bb1a9bd"
 SRC_URI[serde_json-1.0.154.sha256sum] = "e7e9cc8b1b85264074fbcc02a88680c4096b1e47df8f739dceb03bf482f04bd6"
 SRC_URI[serde_repr-0.1.21.sha256sum] = "8d3b1629de253c70a0508c3899572da79ca359fdab27c7920ff00406df418906"
-SRC_URI[serde_spanned-1.1.2.sha256sum] = "4e7523beb55eece201a2356bee0bbca0d1ab466c14c07703b2e0ee6d42cb0c2c"
+SRC_URI[serde_spanned-1.1.3.sha256sum] = "9c187e0a369471c550af028cba56d4f4fa2a489ad28151ae95a4d340a2a8b782"
 SRC_URI[sha1-0.11.0.sha256sum] = "aacc4cc499359472b4abe1bf11d0b12e688af9a805fa5e3016f9a386dc2d0214"
 SRC_URI[sha1dc-0.1.5.sha256sum] = "c5b0ebf6537e3e8db8bb7d21ecb6d7399738c953c757945c6b95e46c4e95df7b"
 SRC_URI[sha2-0.9.9.sha256sum] = "4d58a1e1bf39749807d89cf2d98ac2dfa0ff1cb3faa38fbb64dd88ac8013d800"
-SRC_URI[sha2-0.11.0.sha256sum] = "446ba717509524cb3f22f17ecc096f10f4822d76ab5c0b9822c5f9c284e825f4"
+SRC_URI[sha2-0.11.1.sha256sum] = "47d7069beb7d6ac7b9acd1039986e73443f24234f41074da099d6f994ac9ad19"
 SRC_URI[shadow-rs-2.0.0.sha256sum] = "1dd39b4b2077bd36e60ca28c31d494046e747759cb9b507a7d177bb64787c39e"
 SRC_URI[shared_library-0.1.9.sha256sum] = "5a9e7e0f2bfae24d8a5b5a66c5b257a83c7412304311512a0c054cd5e619da11"
 SRC_URI[shell-words-1.1.1.sha256sum] = "dc6fe69c597f9c37bfeeeeeb33da3530379845f10be461a66d16d03eca2ded77"
@@ -740,17 +740,18 @@ SRC_URI[shlex-2.0.1.sha256sum] = "f8fadd59c855ef2080decdef8ff161eb6661b86933c9d8
 SRC_URI[signal-hook-0.1.17.sha256sum] = "7e31d442c16f047a671b5a71e2161d6e68814012b7f5379d269ebd915fac2729"
 SRC_URI[signal-hook-0.3.18.sha256sum] = "d881a16cf4426aa584979d30bd82cb33429027e42122b169753d6ef1085ed6e2"
 SRC_URI[signal-hook-registry-1.4.8.sha256sum] = "c4db69cba1110affc0e9f7bcd48bbf87b3f4fc7c61fc9155afd4c469eb3d6c1b"
-SRC_URI[siphasher-1.0.3.sha256sum] = "8ee5873ec9cce0195efcb7a4e9507a04cd49aec9c83d0389df45b1ef7ba2e649"
+SRC_URI[siphasher-1.0.4.sha256sum] = "33f4fe9184a62d842c9ef383018f3306d8ba224fd9d836f56d7288308847c256"
+SRC_URI[sirocco-0.3.1.sha256sum] = "10d7c47e1d59501b383fc09e6d00a26d72ceca841cf5c25458762f7006acb39f"
 SRC_URI[slab-0.4.12.sha256sum] = "0c790de23124f9ab44544d7ac05d60440adc586479ce501c1d6d7da3cd8c9cf5"
-SRC_URI[smallvec-1.15.2.sha256sum] = "8ed6a63f02c8539c91a8685a86f4099661ba3da017932f6ebbea6de3f0fa7c90"
-SRC_URI[stable_deref_trait-1.2.1.sha256sum] = "6ce2be8dc25455e1f91df71bfa12ad37d7af1092ae736f3a6cd0e37bc7810596"
+SRC_URI[smallvec-1.16.5.sha256sum] = "149309498a5f7334b12ddae0cad8aba81ce785fe91755068867e017cf98fee46"
+SRC_URI[socket2-0.6.5.sha256sum] = "c3d1e2c7f27f8d4cb10542a02c49005dbd6e93095799d6f3be745fae9f8fedd4"
 SRC_URI[stacker-0.1.25.sha256sum] = "707f49d46706bacf8a2b00d51dace3f9de527c13eec3778f570c411f89e69967"
-SRC_URI[starship-battery-0.11.1.sha256sum] = "e919b7ecd99f2d5ed9efdc8d242ae93d91684181a782dadcbcd72079930155f9"
+SRC_URI[starship-battery-0.12.0.sha256sum] = "a39fd9579fda6d69713f9a2ce793e4488a25a21583006ec7197c5eb73e110bf7"
 SRC_URI[strsim-0.11.1.sha256sum] = "7da8b5736845d9f2fcb837ea5d9e2628564b3b043a70948a3f0b778838c5fb4f"
 SRC_URI[syn-1.0.109.sha256sum] = "72b64191b275b66ffe2469e8af2c1cfe3bafa67b529ead792a6d0160888b4237"
 SRC_URI[syn-2.0.119.sha256sum] = "872831b642d1a07999a962a351ed35b955ea2cfc8f3862091e2a240a84f17297"
-SRC_URI[syn-3.0.4.sha256sum] = "e6275cddf4610d1775e6d1fe9469b2e77d0f39fd98fb7450901b821e0c53649f"
-SRC_URI[systemstat-0.2.7.sha256sum] = "a583abe520746270ffdbdaf0e3039a806f29be9d7034d66466a4839a01de0610"
+SRC_URI[syn-3.0.10.sha256sum] = "4ae9ccbea3a7b0b09443036490c8f34a8b1b760fd345e5c0dae0aac718faea79"
+SRC_URI[systemstat-0.2.8.sha256sum] = "ae48fdc7509942ece1e57cec41013571eca8f8114b0378415e51c9d353f750f2"
 SRC_URI[tauri-winrt-notification-0.8.1.sha256sum] = "f37a6c354fd28fc9e322ed9bd47e3959576dad28c9d58ea1cf888cce1c7ccb36"
 SRC_URI[tempfile-3.27.0.sha256sum] = "32497e9a4c7b38532efcdebeef879707aa9f794296a4f0244f6f69e9bc8574bd"
 SRC_URI[terminal_size-0.4.4.sha256sum] = "230a1b821ccbd75b185820a1f1ff7b14d21da1e442e22c0863ea5f08771a8874"
@@ -759,38 +760,35 @@ SRC_URI[termios-0.3.3.sha256sum] = "411c5bf740737c7918b8b1fe232dca4dc9f8e754b8ad
 SRC_URI[termtree-0.5.1.sha256sum] = "8f50febec83f5ee1df3015341d8bd429f2d1cc62bcba7ea2076759d315084683"
 SRC_URI[termwiz-0.15.0.sha256sum] = "31ef6892cc0348a9b3b8c377addba91e0f6365863d92354bf27559dca81ee8c5"
 SRC_URI[thiserror-1.0.69.sha256sum] = "b6aaf5339b578ea85b50e080feb250a3e8ae8cfcdff9a461c9ec2904bc923f52"
-SRC_URI[thiserror-2.0.20.sha256sum] = "ec86235f5fcc2a73650310756d2ac5b138a5780bbbdfae3eeccec992c435ba4f"
+SRC_URI[thiserror-2.0.21.sha256sum] = "09e52cb86a36cede5cb101bf8908837b3e4c6e5e59fe7fd85c23fb56200d189e"
 SRC_URI[thiserror-impl-1.0.69.sha256sum] = "4fee6c4efc90059e10f81e6d42c60a18f76588c3d74cb83a0b242a2b6c7504c1"
-SRC_URI[thiserror-impl-2.0.20.sha256sum] = "bc04cd3e1236dd4a98afca4569f2deb3f120e5422a4023be2cb683f8486292af"
+SRC_URI[thiserror-impl-2.0.21.sha256sum] = "fe5197923287db20a58125f0bc85c062f7f2c892de97b18c356f9efb14b28524"
 SRC_URI[time-0.3.55.sha256sum] = "cdb87b95ec50ddfa440816d227a17b2ccbdda963a316a727fda0fc4334f7d134"
 SRC_URI[time-core-0.1.9.sha256sum] = "9e1c906769ad99c88eaa54e728060edef082f8e358ff32030cb7c7d315e81109"
 SRC_URI[time-macros-0.2.32.sha256sum] = "7e689342a48d2ea927c87ea50cabf8594854bf940e9310208848d680d668ed85"
 SRC_URI[tiny-keccak-2.0.2.sha256sum] = "2c9d3793400a45f954c52e73d068316d76b6f4e36977e3fcebb13a2721e80237"
-SRC_URI[tinyvec-1.12.0.sha256sum] = "bb4ebadaa0af04fab11ae01eb5f9fdb5f9c5b875506e210e71c07873528baa7f"
-SRC_URI[tinyvec_macros-0.1.1.sha256sum] = "1f3ccbac311fea05f86f61904b462b55fb3df8837a366dfc601a0161d0532f20"
-SRC_URI[toml-1.1.8+spec-1.1.0.sha256sum] = "20489e00e4d8741d6be680764cc12e270655e375a20d1011e844a9c3379e678d"
-SRC_URI[toml_datetime-1.1.2+spec-1.1.0.sha256sum] = "2b86d767906c6c42421dcba507eb9d203e779497710a47782a224bb871653053"
-SRC_URI[toml_edit-0.25.17+spec-1.1.0.sha256sum] = "e3641d5bbb5349a79e1020a242d251efbc546ad8048d133958323ce9c40a9c9c"
-SRC_URI[toml_parser-1.1.5+spec-1.1.0.sha256sum] = "baa693a8032d7e1cada7d0041e96126df243179ff061456783ac7f12bda4744c"
-SRC_URI[toml_writer-1.1.3+spec-1.1.0.sha256sum] = "06bdbd8cfc056b8d2e2e85f29b56a3bdbecb527cef81eb39e3e7b98af4652770"
-SRC_URI[tracing-0.1.44.sha256sum] = "63e71662fa4b2a2c3a26f570f037eb95bb1f85397f3cd8076caed2f026a6d100"
-SRC_URI[tracing-attributes-0.1.31.sha256sum] = "7490cfa5ec963746568740651ac6781f701c9c5ea257c58e057f3ba8cf69e8da"
-SRC_URI[tracing-core-0.1.36.sha256sum] = "db97caf9d906fbde555dd62fa95ddba9eecfd14cb388e4f491a66d74cd5fb79a"
+SRC_URI[tinyvec-1.13.3.sha256sum] = "fd3ca314f692efd6c868f8408f53fe444634a845f96c028b97d35f6a1f79f0ee"
+SRC_URI[toml-1.2.3+spec-1.1.0.sha256sum] = "26b1f26e9485c1fa43ee89fe76e9f3fb9e2e52bb227f8594b4d687496b83d073"
+SRC_URI[toml_datetime-1.1.3+spec-1.1.0.sha256sum] = "173f25c883cd2176a2d8212155638c0a60d484a9d84546d270866f40f56b6e49"
+SRC_URI[toml_edit-0.25.21+spec-1.1.0.sha256sum] = "88497dab46de5bf343ec66b05c251e48c6213f3e9170c70a70a823f7abe886a4"
+SRC_URI[toml_parser-1.1.7+spec-1.1.0.sha256sum] = "0bb28d6e049a9766c3bd91a8326e6179f5b132dec87906bb97018ef7a2f3431a"
+SRC_URI[toml_writer-1.2.0+spec-1.1.0.sha256sum] = "009dbb7700f11c55ef83aebbe4c0e9cf1f1ac0844bd8d6f00dc38f302026e13a"
 SRC_URI[typenum-1.20.1.sha256sum] = "b6f5e870be6c3b371b77fe0ee0bafb859fa4964b4404c27de1d380043c4dda20"
 SRC_URI[ucd-trie-0.1.7.sha256sum] = "2896d95c02a80c6d6a5d6e953d479f5ddf2dfdb6a244441010e373ac0fb88971"
 SRC_URI[uds_windows-1.2.1.sha256sum] = "f2f6fb2847f6742cd76af783a2a2c49e9375d0a111c7bef6f71cd9e738c72d6e"
 SRC_URI[uluru-3.1.0.sha256sum] = "7c8a2469e56e6e5095c82ccd3afb98dad95f7af7929aab6d8ba8d6e0f73657da"
-SRC_URI[unicase-2.9.0.sha256sum] = "dbc4bc3a9f746d862c45cb89d705aa10f187bb96c76001afab07a0d35ce60142"
+SRC_URI[unarray-0.1.4.sha256sum] = "eaea85b334db583fe3274d12b4cd1880032beab409c0d774be044d4480ab9a94"
+SRC_URI[unicase-2.10.0.sha256sum] = "357cc3acc6a036009fd6c973ed009037c732d60d0b4f6c673e9041497482a28f"
 SRC_URI[unicode-bom-2.0.3.sha256sum] = "7eec5d1121208364f6793f7d2e222bf75a915c19557537745b195b253dd64217"
-SRC_URI[unicode-ident-1.0.24.sha256sum] = "e6e4313cd5fcd3dad5cafa179702e2b244f760991f45397d14d4ebf38247da75"
-SRC_URI[unicode-normalization-0.1.25.sha256sum] = "5fd4f6878c9cb28d874b009da9e8d183b5abc80117c40bbd187a1fde336be6e8"
+SRC_URI[unicode-ident-1.0.27.sha256sum] = "a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563"
+SRC_URI[unicode-normalization-0.1.26.sha256sum] = "75cd3fb03d5288b3ba9a1ee103ac7e9cbb59f0b03d64f8ddfcc04dd42758a85d"
 SRC_URI[unicode-segmentation-1.13.3.sha256sum] = "c6f5d3c3b1bf09027a88a6bc961fc00497d651009560b5463668dc81b0fa87a8"
-SRC_URI[unicode-width-0.2.2.sha256sum] = "b4ac048d71ede7ee76d585517add45da530660ef4390e49b098733c6e897f254"
+SRC_URI[unicode-width-0.2.3.sha256sum] = "ca718471876992059f251e33aafc334346ada08042b7661dd1fe313a9bced557"
 SRC_URI[unicode-xid-0.2.6.sha256sum] = "ebc1c04c71510c7f702b52b7c350734c9ff1295c464a03335b00bb84fc54f853"
 SRC_URI[uom-0.38.0.sha256sum] = "a739f83872836c82a4f2527d4e54b37007b3de68cafe7edde95fd695968bf4b9"
 SRC_URI[urlencoding-2.1.3.sha256sum] = "daf8dba3b7eb870caf1ddeed7bc9d2a049f3cfdfae7cb521b087cc33ae4c49da"
 SRC_URI[utf8parse-0.2.2.sha256sum] = "06abde3611657adf66d383f00b093d7faecc7fa57071cce2578660c9f1010821"
-SRC_URI[uuid-1.26.0.sha256sum] = "b5772d71c9be8a8a6ac2117d949c5b224c1b72241bb611d9a3012edcf8af7812"
+SRC_URI[uuid-1.29.1.sha256sum] = "4a06f08a856b009bc7bbaf7d3e79808595d032dd19074c0c2ef26e49e03e6bdc"
 SRC_URI[version_check-0.9.5.sha256sum] = "0b928f33d975fc6ad9f86c8f283853ad26bdd5b10b7f1542aa2fa15e2289105a"
 SRC_URI[versions-8.0.1.sha256sum] = "aed0cec8c446a74ad81d34aa505e687e8a8fc411a9ca924f8c44e023d9c42358"
 SRC_URI[vtparse-0.6.2.sha256sum] = "6d9b2acfb050df409c972a37d3b8e08cdea3bddb0c09db9d53137e504cfabed0"
@@ -799,11 +797,11 @@ SRC_URI[wasi-0.11.1+wasi-snapshot-preview1.sha256sum] = "ccf3ec651a847eb01de73cc
 SRC_URI[wasi-0.14.7+wasi-0.2.4.sha256sum] = "883478de20367e224c0090af9cf5f9fa85bed63a95c1abf3afc5c083ebc06e8c"
 SRC_URI[wasip2-1.0.4+wasi-0.2.12.sha256sum] = "b67efb37e106e55ce722a510d6b5f9c17f083e5fc79afc2badeb12cc313d9487"
 SRC_URI[wasite-1.0.2.sha256sum] = "66fe902b4a6b8028a753d5424909b764ccf79b7a209eac9bf97e59cda9f71a42"
-SRC_URI[wasm-bindgen-0.2.127.sha256sum] = "1b70935747edd64d89de3efa29d73789b806c15798f8e7dca4d8ac356b50ce70"
-SRC_URI[wasm-bindgen-macro-0.2.127.sha256sum] = "77775f8f3f7217702089053b94958f8f54061a3f663417df76e19cbdcca29bc1"
-SRC_URI[wasm-bindgen-macro-support-0.2.127.sha256sum] = "e11d33f857dc2fb11b8bc75aee111aa9cbeb12cd9f25efd3d4c2a3dd4e235284"
-SRC_URI[wasm-bindgen-shared-0.2.127.sha256sum] = "7ef64dbcc55df09c7e5a46182d181c2cfa3e925f3da937ea764728b4bbb9dcbf"
-SRC_URI[web-sys-0.3.104.sha256sum] = "c435338968042f4f59a557f690a253676d47ce13ceb55d70100e7facf6620a30"
+SRC_URI[wasm-bindgen-0.2.130.sha256sum] = "a0181c14ddd6c7b8b0b0132a5f1ea2f32be0d893cd3ea97b6e3b28886b8a3d1c"
+SRC_URI[wasm-bindgen-macro-0.2.130.sha256sum] = "6e931a02a39abdbf66966fc35902b5ed58344750a70885bed4ebb3d8eaf28ed9"
+SRC_URI[wasm-bindgen-macro-support-0.2.130.sha256sum] = "2ca4b54280e455bd831e33a6b8e734baf432fe63fbc35c42ac14ce67a043a53a"
+SRC_URI[wasm-bindgen-shared-0.2.130.sha256sum] = "3b1f9c3798725016c6ee5f2f57869ec0831e8bbc0ab0310a86e787e97f41389e"
+SRC_URI[web-sys-0.3.107.sha256sum] = "d7d179596ff5ec0f6de4db64d54011bde6289cc49603d3a6e4ce3f329207ab88"
 SRC_URI[which-8.0.6.sha256sum] = "bae2f2b2b816647a1cab1acc91f5bd20812d53cb344382635ec2181940c8034f"
 SRC_URI[whoami-2.1.3.sha256sum] = "626c4bac6755d76ffc12cb01b2eac751db1996b9e0041de9aa02c8c211ddc82c"
 SRC_URI[winapi-0.3.9.sha256sum] = "5c839a674fcd7a98952e593242ea400abe93992746761e38641405d28b00f419"
@@ -811,30 +809,42 @@ SRC_URI[winapi-i686-pc-windows-gnu-0.4.0.sha256sum] = "ac3b87c63620426dd9b991e5c
 SRC_URI[winapi-util-0.1.11.sha256sum] = "c2a7b1c03c876122aa43f3020e6c3c3ee5c05081c9a00739faf7503aeba10d22"
 SRC_URI[winapi-x86_64-pc-windows-gnu-0.4.0.sha256sum] = "712e227841d057c1ee1cd2fb22fa7e5a5461ae8e48fa2ca79ec42cfc1931183f"
 SRC_URI[windows-0.62.2.sha256sum] = "527fadee13e0c05939a6a05d5bd6eec6cd2e3dbd648b9f8e447c6518133d8580"
+SRC_URI[windows-0.101.0.sha256sum] = "fa86febe1d5f623619e56067e9c6f84c368cf94f9f36df738875a0dc5affd752"
 SRC_URI[windows-collections-0.3.2.sha256sum] = "23b2d95af1a8a14a3c7367e1ed4fc9c20e0a26e79551b1454d72583c97cc6610"
+SRC_URI[windows-collections-0.101.0.sha256sum] = "c988c3f56b2a0cf740d2837950f25c43539ea6c004a5244085ce6749e1c61f29"
 SRC_URI[windows-core-0.62.2.sha256sum] = "b8e83a14d34d0623b51dce9581199302a221863196a1dde71a7663a4c2be9deb"
+SRC_URI[windows-core-0.101.0.sha256sum] = "27abecb0bac0f1602c4e0d0c885aca58e9a2a25d852135b96e4d0f9daf989aac"
 SRC_URI[windows-future-0.3.2.sha256sum] = "e1d6f90251fe18a279739e78025bd6ddc52a7e22f921070ccdc67dde84c605cb"
+SRC_URI[windows-future-0.101.0.sha256sum] = "6c1de418ec955682054a08c9a2925719c76af9408397fd89fc7c2418bd3b2551"
 SRC_URI[windows-implement-0.60.2.sha256sum] = "053e2e040ab57b9dc951b72c264860db7eb3b0200ba345b4e4c3b14f67855ddf"
+SRC_URI[windows-implement-0.101.0.sha256sum] = "33a7f9008fbe08b219a4d9b2db1ceff71b9ed7f0e02472a3bf2046a2b258f933"
 SRC_URI[windows-interface-0.59.3.sha256sum] = "3f316c4a2570ba26bbec722032c4099d8c8bc095efccdc15688708623367e358"
+SRC_URI[windows-interface-0.101.0.sha256sum] = "67d1b654cf5aa8120c8c796fe6c88f0e0407512c341e83ea7bb65b933b596474"
 SRC_URI[windows-link-0.2.1.sha256sum] = "f0805222e57f7521d6a62e36fa9163bc891acd422f971defe97d64e70d0a4fe5"
+SRC_URI[windows-link-0.101.0.sha256sum] = "f4e57b2aae53a240c62b65069a63eaf8d5fa747f5d0d8e670c5210a98847bce4"
 SRC_URI[windows-numerics-0.3.1.sha256sum] = "6e2e40844ac143cdb44aead537bbf727de9b044e107a0f1220392177d15b0f26"
+SRC_URI[windows-numerics-0.101.0.sha256sum] = "5d54e417b9761be91da0ab663a5e393e9e54820e55fa9a1d902b978bda3a71ba"
+SRC_URI[windows-reference-0.101.0.sha256sum] = "f0a017bb8eab108f37103deaa4eaad24ce324c30c6f72628a59250be24c87466"
 SRC_URI[windows-result-0.4.1.sha256sum] = "7781fa89eaf60850ac3d2da7af8e5242a5ea78d1a11c49bf2910bb5a73853eb5"
+SRC_URI[windows-result-0.101.0.sha256sum] = "a02baed928b12dbc90e3a37d1504af179d275e13427510f6bcded0607c9251a7"
 SRC_URI[windows-strings-0.5.1.sha256sum] = "7837d08f69c77cf6b07689544538e017c1bfcf57e34b4c0ff58e6c2cd3b37091"
+SRC_URI[windows-strings-0.101.0.sha256sum] = "3301e29c2a308301e0e84fe4242684b1310864f3e15aba65b4ae41f1a44f7f95"
 SRC_URI[windows-sys-0.61.2.sha256sum] = "ae137229bcbd6cdf0f7b80a31df61766145077ddf49416a728b02cb3921ff3fc"
 SRC_URI[windows-threading-0.2.1.sha256sum] = "3949bd5b99cafdf1c7ca86b43ca564028dfe27d66958f2470940f73d86d75b37"
+SRC_URI[windows-threading-0.101.0.sha256sum] = "4e1e41d72a0564ebe2cbb9487ed918acfc71d541683b84816a424dc3c7939592"
+SRC_URI[windows-time-0.101.0.sha256sum] = "186ef23b1710095987bf5281bd19e3669934d4353946f24cbdcfd0ed4f2deff6"
 SRC_URI[windows-version-0.1.7.sha256sum] = "e4060a1da109b9d0326b7262c8e12c84df67cc0dbc9e33cf49e01ccc2eb63631"
-SRC_URI[winnow-1.0.4.sha256sum] = "23b97319f7b8343df12cc98938e5c3eb436064524c8d2b4e30a1d3a36eecdf81"
+SRC_URI[winnow-1.0.5.sha256sum] = "8c3b93199df0ab874cdf0c6a94f0a0dc3423fe41f1cafb62b8bd7b1deb277aef"
+SRC_URI[winreg-0.56.0.sha256sum] = "7d6f32a0ff4a9f6f01231eb2059cc85479330739333e0e58cadf03b6af2cca10"
 SRC_URI[winresource-0.1.34.sha256sum] = "a2bc6d36480b829272a5bdabf08e6dca8004761c1da7e35efef800540c66221b"
 SRC_URI[wit-bindgen-0.57.1.sha256sum] = "1ebf944e87a7c253233ad6766e082e3cd714b5d03812acc24c318f549614536e"
-SRC_URI[yaml-rust2-0.13.0.sha256sum] = "57e5b818a27a4cd30884ea380857a5e56f7ec3ba24a3990a3cc0b95af3238e18"
-SRC_URI[zbus-5.19.0.sha256sum] = "5db4be7c075cb421e4b7ee645541604239bd243ba7c357511f4ff3a74b555907"
-SRC_URI[zbus_macros-5.19.0.sha256sum] = "2990635d09ade6df1868f72f8cac69a876a90981e8bd3c40b1be413f8dc88f40"
-SRC_URI[zbus_names-4.3.4.sha256sum] = "d8bf88b4a3ff53e883001e0e0115b297a9d53c31b9c1edd2bfdd853e3428624e"
-SRC_URI[zcheapstr-1.1.0.sha256sum] = "d1afec51604565183aeb5c54c20aeab286120d4e4460f7f76e3e8bb8c0d99473"
-SRC_URI[zerocopy-0.8.56.sha256sum] = "556764e583adb45a9f8d413c2a147fa7e8d821e48e12b14fd560b607998b75eb"
-SRC_URI[zerocopy-derive-0.8.56.sha256sum] = "f2ab42fc20575779bd240faa45f94a74256f755c0fa9e89f0ede20d91d0cdfc1"
-SRC_URI[zlib-rs-0.6.7.sha256sum] = "34b31d188d9d685a4f9c7b46d6e36631b07058d2cfe190267adce54dc230bf12"
+SRC_URI[yaml-rust2-0.13.2.sha256sum] = "4a8af4469040402b7fe43c26575bab9a3069f0717c4a2931ecf4fb8728ee4cec"
+SRC_URI[zbus-6.2.1.sha256sum] = "0ddb2961d9587ef9f24ad14cde1c3bc4c5edc9f1525932a8cffdd5bd98886eb9"
+SRC_URI[zbus_macros-6.2.1.sha256sum] = "083b38add47c340fc12ec560124fb1d9c23acb584f7021099f85ec6587a03c54"
+SRC_URI[zbus_utils-6.1.0.sha256sum] = "af55e52da295311b368c45bcae221f020e28e97a2420360170ce389218e76ec7"
+SRC_URI[zcheapstr-1.2.0.sha256sum] = "939f186d9ecebe044315a5cb6d6f78568bbc21152adc954d5a0c2f58bdbc9920"
+SRC_URI[zerocopy-0.8.63.sha256sum] = "e5fe1f8f1b06191a00962174c61aa5005e0bb391a6d80d07e24d115c01a92ed8"
+SRC_URI[zerocopy-derive-0.8.63.sha256sum] = "863ad3ac83293fb4d740aedbfdc9240dd8d1a50c1099acd76ce80ce7c7230c7f"
+SRC_URI[zlib-rs-0.6.8.sha256sum] = "b268e58e7c693d7c271f93ffc4ba3b380412554231c85bf61ca7af91042a4112"
 SRC_URI[zmij-1.0.23.sha256sum] = "29666d0abbfad1e3dc4dcf6144730dd3a3ab225bbbdac83319345b1b44ccfc1b"
-SRC_URI[zvariant-5.15.0.sha256sum] = "c1d34c27cc6cdd1f458427519dd6b8612f7b7e3f7b9a0b2355d041dda9869147"
-SRC_URI[zvariant_derive-5.15.0.sha256sum] = "864155e69b4352db0c7f374917bf45d1e0c8d17659c8b3dbf9795f3673f8c497"
-SRC_URI[zvariant_utils-4.2.0.sha256sum] = "bad0294361a320b694a328460dc73add56c306150f5cb6bfafc44446120008a3"
+SRC_URI[zruntime-0.2.2.sha256sum] = "23ef5ed7d628cdf0af82f93dfe03330a8e37383bf7422a1d3d6eb72326680be5"
