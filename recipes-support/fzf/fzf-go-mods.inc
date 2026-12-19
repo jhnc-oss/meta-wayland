@@ -11,4 +11,5 @@ SRC_URI += "\
     gomod://github.com/rivo/uniseg;version=v0.4.7;sha256sum=b995e4aa0cc1e5779cc61138ac925cb8c1e963e40c80e4b93ee8553812ebb792 \
     gomod://golang.org/x/sys;version=v0.35.0;sha256sum=dc3c20611168aaa8fda0d71999be1a5222a0ba57bc767c978a590e41ff2ede35 \
     gomod://golang.org/x/term;version=v0.34.0;sha256sum=22281cbf30560433d57de8d72c1151f9cac2917795dc6e9f694f7a525bb5309c \
+    gomod://golang.org/x/text;version=v0.28.0;sha256sum=46259e1416ae7ec6adf1867c5f9fab32af0476a148e3c95f1dfbb134f4acf48d \
 "

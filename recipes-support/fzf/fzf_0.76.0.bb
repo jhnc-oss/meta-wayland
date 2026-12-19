@@ -7,7 +7,7 @@ GO_IMPORT = "github.com/junegunn/fzf"
 
 SRC_URI = "git://${GO_IMPORT};destsuffix=${BB_GIT_DEFAULT_DESTSUFFIX}/src/${GO_IMPORT};branch=master;protocol=https;tag=v${PV}"
 
-SRCREV = "c7bf2b8eea25952dd257a466c0afa72faae206fb"
+SRCREV = "96b2a98076a60bfd837fff21ffa57ca4c671c3ef"
 
 require ${PN}-go-mods.inc ${PN}-licenses.inc
 
