@@ -4,4 +4,4 @@ DEPENDS += "\
     wlroots-0.20 \
 "
 
-SRCREV = "5491610293a59123710861330be92e4c2ec93840"
+SRCREV = "e6aa30e92b0a64e03b232edbc25c99fb2b86c6ff"
