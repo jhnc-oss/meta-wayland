@@ -7,7 +7,7 @@ LIC_FILES_CHKSUM = "file://LICENSE;md5=778ddc598b3f2a2da3657dda514da983"
 DEPENDS = "pixman"
 
 SRC_URI = "git://github.com/hyprwm/hyprutils.git;protocol=https;branch=main"
-SRCREV = "73d41c6ad7ca5a13b059ac31980731afbfc825a3"
+SRCREV = "464a0346f0bd421e0c0df68f1200f247dd6a9c0d"
 
 inherit cmake pkgconfig
 
