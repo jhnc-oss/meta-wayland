@@ -77,7 +77,7 @@ EOF
 
 do_install:append() {
 	rm -rf ${D}${includedir} ${D}${libdir}/pkgconfig
-	rm -f ${D}${libdir}/*.a
+	rm -f ${D}${libdir}/*.a ${D}${bindir}/di-edid-decode
 }
 
 FILES_SOLIBSDEV = ""
