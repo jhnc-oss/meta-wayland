@@ -25,11 +25,10 @@ DEPENDS = " \
   wayland-protocols \
  "
 
-SRC_URI = "git://github.com/hyprwm/hyprtoolkit.git;protocol=https;branch=main"
+SRC_URI = "git://github.com/hyprwm/hyprtoolkit.git;protocol=https;branch=main;tag=v${PV}"
 SRC_URI += "file://0001-CMakeLists.txt-fix-linking-with-opengl.patch"
 
-SRCREV = "92646e15fb295285b10de626f2d9597216465f7b"
-PV:append = "+git"
+SRCREV = "954ad520a378e50827e342ca25c7b5230cfe40e4"
 
 inherit cmake pkgconfig
 
