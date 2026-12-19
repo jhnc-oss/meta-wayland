@@ -3,7 +3,7 @@ LICENSE = "GPL-3.0-only"
 LIC_FILES_CHKSUM = "file://LICENSE;md5=1ebbd3e34237af26da5dc08a4e440464"
 
 SRC_URI = "git://github.com/Vladimir-csp/app2unit.git;protocol=https;branch=master;tag=v${PV}"
-SRCREV = "47e23ec6ab9e97bbe335c32fb640744a29bf32f7"
+SRCREV = "78519f3ab22bee2721e25a11e25f5c3b71be1fd9"
 
 DEPENDS = "scdoc-native gzip-native"
 
