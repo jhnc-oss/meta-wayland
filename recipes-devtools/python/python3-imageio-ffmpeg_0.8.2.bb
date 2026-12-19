@@ -6,6 +6,6 @@ SRC_URI = "git://github.com/imageio/imageio-ffmpeg.git;protocol=https;branch=mai
 
 inherit python_setuptools_build_meta
 
-SRCREV = "26277bb102b64c42d939c3a550301edbe2c81921"
+SRCREV = "06bfcb1c45363066dea2c02ab0dda2999642d5a3"
 
 RDEPENDS:${PN} += "ffmpeg python3-imageio"
