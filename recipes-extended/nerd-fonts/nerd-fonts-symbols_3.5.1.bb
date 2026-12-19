@@ -6,8 +6,8 @@ SRC_URI = "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/v${PV}/patched
 SRC_URI += "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/v${PV}/patched-fonts/NerdFontsSymbolsOnly/SymbolsNerdFontMono-Regular.ttf;name=mono"
 SRC_URI += "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/v${PV}/LICENSE;name=license"
 
-SRC_URI[regular.sha256sum] = "71db104aa66567d0efe0b98758f9dfc1895573a453fe85fb53d1c38544a55106"
-SRC_URI[mono.sha256sum] = "f0f624d9b474bea1662cf7e862d44aebe1ae1f6c7f9cb7a0ca5d0e5ac9561c60"
+SRC_URI[regular.sha256sum] = "2839f0a572d4559f3f17a6fb74b8772e183f0c0a47150998ab194932cad55829"
+SRC_URI[mono.sha256sum] = "fe471e538392f51910faab985fa8e192a39dd3426125edd15b71b3680df0e749"
 SRC_URI[license.sha256sum] = "1f6ad4edae6479aaace3112ede5279a23284ae54b2a34db66357aef5f64df160"
 
 inherit fontcache
