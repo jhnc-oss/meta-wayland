@@ -41,7 +41,7 @@ PACKAGECONFIG ?= " \
 "
 
 SRC_URI = "git://gitlab.freedesktop.org/wlroots/wlroots.git;branch=master;protocol=https"
-SRCREV = "efb9f030bec155eadbca6207b7345ee126728425"
+SRCREV = "48ccfd64dadac33009601ab8442b99567acb3f8a"
 
 
 inherit meson pkgconfig features_check
