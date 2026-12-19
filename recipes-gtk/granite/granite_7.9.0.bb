@@ -15,7 +15,7 @@ REQUIRED_DISTRO_FEATURES = "gobject-introspection-data"
 
 SRC_URI = "git://github.com/elementary/granite.git;protocol=https;nobranch=1;tag=${PV}"
 
-SRCREV = "4cd5188619e65f2f2410c9af834df903f6e4f85e"
+SRCREV = "8dc2b718f4c8ee7aec87c69a66bc68c3faf820e2"
 
 inherit meson pkgconfig gobject-introspection vala features_check
 
