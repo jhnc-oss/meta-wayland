@@ -29,7 +29,7 @@ DEPENDS = " \
 	wayland-protocols \
 "
 
-SRCREV = "74efcdc96ee6d08480815064dab5112e0101eb1a"
+SRCREV = "67fcb792c0ba89ded31d3b0685e4a5723cb7046f"
 
 inherit cmake pkgconfig features_check
 
