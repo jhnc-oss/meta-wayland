@@ -37,6 +37,7 @@ RRECOMMENDS:${PN} ?= " \
 "
 
 SRC_URI = "git://github.com/swaywm/sway.git;protocol=https;branch=v1.12;tag=${PV}"
+SRC_URI += "file://0001-ipc-json-input-handle-LIBINPUT_CONFIG_SCROLL_CIRCULAR.patch"
 
 SRCREV = "88869399f421d9180dd8b6ed0b5a1f4a3585d252"
 
