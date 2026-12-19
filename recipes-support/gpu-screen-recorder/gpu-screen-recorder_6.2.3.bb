@@ -23,7 +23,7 @@ DEPENDS = " \
 REQUIRED_DISTRO_FEATURES = "wayland x11"
 
 SRC_URI = "git://repo.dec05eba.com/gpu-screen-recorder;protocol=https;branch=master;tag=${PV}"
-SRCREV = "663efa8d52ec9c4914d521be82f67769a456fdc7"
+SRCREV = "fc2cf1585aef7fd1c9979fe1bbb29a6d4aa94416"
 
 inherit meson pkgconfig features_check
 
