@@ -8,8 +8,7 @@ inherit cmake pkgconfig
 DEPENDS += "brotli"
 
 SRC_URI = "git://github.com/google/woff2.git;protocol=https;branch=master;tag=v${PV}"
-SR_URI += "file://0001-include-woff2-output.h-include-missing-cstdint.patch"
-SRCREV = "1bccf208bca986e53a647dfe4811322adb06ecf8"
+SRCREV = "4edca8e204ce91eb79a0d4064a3801c075bb971e"
 
 EXTRA_OECMAKE += "-DCMAKE_POLICY_VERSION_MINIMUM=3.5"
 
