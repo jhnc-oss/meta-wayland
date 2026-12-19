@@ -16,6 +16,10 @@ DEPENDS = " \
 	xcomposite \
 	libpulse \
 	libdrm \
+	ffmpeg \
+	libva \
+	virtual/egl \
+	virtual/libgl \
 	wayland \
 	wayland-native \
 	desktop-file-utils-native \
@@ -24,7 +28,7 @@ DEPENDS = " \
 REQUIRED_DISTRO_FEATURES = "wayland x11"
 
 SRC_URI = "gitsm://repo.dec05eba.com/gpu-screen-recorder-ui;protocol=https;branch=master"
-SRCREV = "b8f72e41aa8f113fc97804a3b10a860cd26c0dab"
+SRCREV = "4cf6bff53e670f80f0e4a7b857611dcaa9c503d1"
 
 inherit meson pkgconfig features_check mime mime-xdg
 
