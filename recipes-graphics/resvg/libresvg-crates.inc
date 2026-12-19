@@ -21,6 +21,11 @@ SRC_URI += " \
     crate://crates.io/either/1.17.0 \
     crate://crates.io/euclid/0.22.14 \
     crate://crates.io/fdeflate/0.3.7 \
+    crate://crates.io/fearless_simd/1.3.0 \
+    crate://crates.io/filtra/0.1.0 \
+    crate://crates.io/filtra_core/0.1.0 \
+    crate://crates.io/filtra_kernels/0.1.0 \
+    crate://crates.io/filtra_types/0.1.0 \
     crate://crates.io/flate2/1.1.9 \
     crate://crates.io/float-cmp/0.9.0 \
     crate://crates.io/foldhash/0.2.0 \
@@ -29,7 +34,7 @@ SRC_URI += " \
     crate://crates.io/fontdb/0.24.0 \
     crate://crates.io/fuchsia-cprng/0.1.1 \
     crate://crates.io/gif/0.14.2 \
-    crate://crates.io/harfrust/0.15.0 \
+    crate://crates.io/harfrust/0.16.1 \
     crate://crates.io/image-webp/0.2.4 \
     crate://crates.io/imagesize/0.15.0 \
     crate://crates.io/itertools/0.14.0 \
@@ -62,7 +67,7 @@ SRC_URI += " \
     crate://crates.io/rand_pcg/0.1.2 \
     crate://crates.io/rand_xorshift/0.1.1 \
     crate://crates.io/rdrand/0.4.0 \
-    crate://crates.io/read-fonts/0.46.0 \
+    crate://crates.io/read-fonts/0.47.0 \
     crate://crates.io/rgb/0.8.53 \
     crate://crates.io/roxmltree/0.20.0 \
     crate://crates.io/roxmltree/0.21.1 \
@@ -70,7 +75,7 @@ SRC_URI += " \
     crate://crates.io/simplecss/0.2.2 \
     crate://crates.io/siphasher/0.2.3 \
     crate://crates.io/siphasher/1.0.3 \
-    crate://crates.io/skrifa/0.49.0 \
+    crate://crates.io/skrifa/0.50.0 \
     crate://crates.io/slotmap/1.1.1 \
     crate://crates.io/smallvec/1.15.2 \
     crate://crates.io/stable_deref_trait/1.2.1 \
@@ -118,6 +123,11 @@ SRC_URI[data-url-0.3.2.sha256sum] = "be1e0bca6c3637f992fc1cc7cbc52a78c1ef6db076d
 SRC_URI[either-1.17.0.sha256sum] = "9e5e8f6c15a24b9a3ee5efec809ccd006d3b30e8b3bb63c39af737c7f87daa1d"
 SRC_URI[euclid-0.22.14.sha256sum] = "f1a05365e3b1c6d1650318537c7460c6923f1abdd272ad6842baa2b509957a06"
 SRC_URI[fdeflate-0.3.7.sha256sum] = "1e6853b52649d4ac5c0bd02320cddc5ba956bdb407c4b75a2c6b75bf51500f8c"
+SRC_URI[fearless_simd-1.3.0.sha256sum] = "6a7107516a8be9a4ffe92495f3dbfe04348be0ad18f17c67a1d846511f99e599"
+SRC_URI[filtra-0.1.0.sha256sum] = "0a216025bc7086817e6b913df3cde4306056dce12c20915d704209900a658d95"
+SRC_URI[filtra_core-0.1.0.sha256sum] = "458c494d2dc1ad1f3aafa447ccd47d603e52eab73d686237b12e8afb89469733"
+SRC_URI[filtra_kernels-0.1.0.sha256sum] = "207d8b1e6d5fb7dc9c49a331c5162957205cdf3e80fbf83c1d602a59f3a0aede"
+SRC_URI[filtra_types-0.1.0.sha256sum] = "737a4db0adb76b7be609d183b6200b4941b4136fde3c12cab2252a9d6af18b9e"
 SRC_URI[flate2-1.1.9.sha256sum] = "843fba2746e448b37e26a819579957415c8cef339bf08564fe8b7ddbd959573c"
 SRC_URI[float-cmp-0.9.0.sha256sum] = "98de4bbd547a563b716d8dfa9aad1cb19bfab00f4fa09a6a4ed21dbcf44ce9c4"
 SRC_URI[foldhash-0.2.0.sha256sum] = "77ce24cb58228fbb8aa041425bb1050850ac19177686ea6e0f41a70416f56fdb"
@@ -126,7 +136,7 @@ SRC_URI[fontconfig-parser-0.5.8.sha256sum] = "bbc773e24e02d4ddd8395fd30dc1475242
 SRC_URI[fontdb-0.24.0.sha256sum] = "2660c5e9157bf76d2db1294e4a9feba604ef610819a3b591088d0d8392a3290f"
 SRC_URI[fuchsia-cprng-0.1.1.sha256sum] = "a06f77d526c1a601b7c4cdd98f54b5eaabffc14d5f2f0296febdc7f357c6d3ba"
 SRC_URI[gif-0.14.2.sha256sum] = "ee8cfcc411d9adbbaba82fb72661cc1bcca13e8bba98b364e62b2dba8f960159"
-SRC_URI[harfrust-0.15.0.sha256sum] = "865dcc4105d51c323d8fedbb2d75b5e9c8ecddf5613f74c82f851d0afbc97114"
+SRC_URI[harfrust-0.16.1.sha256sum] = "0690f8c81dfeca8987d8518cf1c861d7b58d43ad0cedae9184d41af236effb9c"
 SRC_URI[image-webp-0.2.4.sha256sum] = "525e9ff3e1a4be2fbea1fdf0e98686a6d98b4d8f937e1bf7402245af1909e8c3"
 SRC_URI[imagesize-0.15.0.sha256sum] = "65b27460c2c92b037f3f94c538ed9a3342f3fdf923606781629ccb35f82d042a"
 SRC_URI[itertools-0.14.0.sha256sum] = "2b192c782037fadd9cfa75548310488aabdbf3d2da73885b31bd0abd03351285"
@@ -159,7 +169,7 @@ SRC_URI[rand_os-0.1.3.sha256sum] = "7b75f676a1e053fc562eafbb47838d67c84801e38fc1
 SRC_URI[rand_pcg-0.1.2.sha256sum] = "abf9b09b01790cfe0364f52bf32995ea3c39f4d2dd011eac241d2914146d0b44"
 SRC_URI[rand_xorshift-0.1.1.sha256sum] = "cbf7e9e623549b0e21f6e97cf8ecf247c1a8fd2e8a992ae265314300b2455d5c"
 SRC_URI[rdrand-0.4.0.sha256sum] = "678054eb77286b51581ba43620cc911abf02758c91f93f479767aed0f90458b2"
-SRC_URI[read-fonts-0.46.0.sha256sum] = "bdaa4fffe9ff3ca2c353fa9729792805b9b3e324695ff5a081f860612e81b330"
+SRC_URI[read-fonts-0.47.0.sha256sum] = "a39d2f8f681030a7bcbbcf3e8568775ac2393afd51401a2e2133ee89e3953897"
 SRC_URI[rgb-0.8.53.sha256sum] = "47b34b781b31e5d73e9fbc8689c70551fd1ade9a19e3e28cfec8580a79290cc4"
 SRC_URI[roxmltree-0.20.0.sha256sum] = "6c20b6793b5c2fa6553b250154b78d6d0db37e72700ae35fad9387a46f487c97"
 SRC_URI[roxmltree-0.21.1.sha256sum] = "f1964b10c76125c36f8afe190065a4bf9a87bf324842c05701330bba9f1cacbb"
@@ -167,7 +177,7 @@ SRC_URI[simd-adler32-0.3.10.sha256sum] = "3a219298ac11a56ea9a6d2120044824d6f01ae
 SRC_URI[simplecss-0.2.2.sha256sum] = "7a9c6883ca9c3c7c90e888de77b7a5c849c779d25d74a1269b0218b14e8b136c"
 SRC_URI[siphasher-0.2.3.sha256sum] = "0b8de496cf83d4ed58b6be86c3a275b8602f6ffe98d3024a869e124147a9a3ac"
 SRC_URI[siphasher-1.0.3.sha256sum] = "8ee5873ec9cce0195efcb7a4e9507a04cd49aec9c83d0389df45b1ef7ba2e649"
-SRC_URI[skrifa-0.49.0.sha256sum] = "a7459fb60888ad9a5f367dd293fa2fb9df142cb451aa6bfd6cd66a7d6a9b739d"
+SRC_URI[skrifa-0.50.0.sha256sum] = "e85ba678a6023a063d0a78c8770f1c166674ef46af13523d05eff67430f79dfe"
 SRC_URI[slotmap-1.1.1.sha256sum] = "bdd58c3c93c3d278ca835519292445cb4b0d4dc59ccfdf7ceadaab3f8aeb4038"
 SRC_URI[smallvec-1.15.2.sha256sum] = "8ed6a63f02c8539c91a8685a86f4099661ba3da017932f6ebbea6de3f0fa7c90"
 SRC_URI[stable_deref_trait-1.2.1.sha256sum] = "6ce2be8dc25455e1f91df71bfa12ad37d7af1092ae736f3a6cd0e37bc7810596"
