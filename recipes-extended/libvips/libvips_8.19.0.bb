@@ -1,5 +1,5 @@
 SUMMARY = "libvips : an image processing library"
-HOMEPAGE = "https://github.com/dloebl/libvips"
+HOMEPAGE = "https://github.com/libvips/libvips"
 LICENSE = "LGPL-2.1-only"
 LIC_FILES_CHKSUM = "file://LICENSE;md5=4fbd65380cdd255951079008b364516c"
 
@@ -7,8 +7,8 @@ DEPENDS = "glib-2.0 expat fontconfig libheif jpeg lcms orc libpng poppler libjxl
 
 inherit meson  pkgconfig gettext gobject-introspection gi-docgen
 
-SRC_URI = "git://github.com/dloebl/libvips.git;protocol=https;nobranch=1"
-SRCREV = "d00e58e8afa0bb11830d4f6fdeacc076eb6bf748"
+SRC_URI = "git://github.com/libvips/libvips.git;protocol=https;nobranch=1;tag=v${PV}"
+SRCREV = "137905684a6826c2a52430a5e513f87f52c524a6"
 
 GIR_MESON_ENABLE_FLAG = 'enabled'
 GIR_MESON_DISABLE_FLAG = 'disabled'
