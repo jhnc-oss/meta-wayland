@@ -23,7 +23,7 @@ SRC_URI = " \
 	git://github.com/ErikReider/SwayNotificationCenter.git;protocol=https;nobranch=1;tag=v${PV} \
 "
 
-SRCREV = "1043ef98ec97a27e24192a726576fce807d2ee49"
+SRCREV = "25044b7ba9880df4e443385516a7aabe8868e953"
 
 inherit meson pkgconfig vala manpages
 
