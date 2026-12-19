@@ -60,7 +60,7 @@ SRC_URI = "   \
 	file://0001-meson.build-dont-use-wrap-based-subprojects.patch \
 	file://0001-meson.build-dont-leak-buildpath.patch \
 "
-SRCREV = "e6674a98118ca7b098b98a3874b8f195ae1bf750"
+SRCREV = "87b52b06af91aaf5339264a437ea97f070793c7e"
 
 
 inherit meson pkgconfig features_check
