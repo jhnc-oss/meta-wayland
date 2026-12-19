@@ -11,7 +11,7 @@ SRC_URI = " \
 	git://github.com/Vladimir-csp/uwsm.git;protocol=https;branch=master;tag=v${PV} \
 	file://0001-uwsm-meson.build-dont-fail-for-missing-python-module.patch \
 "
-SRCREV = "05da94b3da620ebd41432eba5eac6c81354e30fa"
+SRCREV = "67eda20a4821b2351e0abe929480e9101e751aca"
 
 
 PACKAGECONFIG ?= "uuctl uwsm-app fumon"
