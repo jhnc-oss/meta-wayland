@@ -4,8 +4,8 @@ LIC_FILES_CHKSUM = "file://LICENSE;md5=7246f848faa4e9c9fc0ea91122d6e680"
 
 inherit python_hatchling
 
-SRC_URI += "git://github.com/yt-dlp/yt-dlp.git;protocol=https;nobranch=1;tag=2026.12.06"
-SRCREV = "8e2116f51251506f0f041f089695a375b528ed4b"
+SRC_URI += "git://github.com/yt-dlp/yt-dlp.git;protocol=https;nobranch=1;tag=2026.12.12"
+SRCREV = "86991dfea6bcfd83eb25c29579026f60460aed13"
 
 RRECOMMENDS:${PN} += " \
 	ejs \
