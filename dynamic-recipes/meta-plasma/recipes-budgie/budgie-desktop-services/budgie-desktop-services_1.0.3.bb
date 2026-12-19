@@ -1,10 +1,10 @@
 SUMMARY = "Budgie Desktop Services is the future central hub and orchestrator for Budgie Desktop"
-HOMEPAGE = "https://github.com/BuddiesOfBudgie/budgie-desktop-services"
+HOMEPAGE = "https://forge.moderndesktop.dev/BuddiesOfBudgie/budgie-desktop-services"
 LICENSE = "MPL-2.0"
 LIC_FILES_CHKSUM = "file://COPYING;md5=f75d2927d3c1ed2414ef72048f5ad640"
 
-SRC_URI = "git://github.com/BuddiesOfBudgie/budgie-desktop-services.git;protocol=https;nobranch=1;tag=${PV}"
-SRCREV = "daa5694998ad21b7be3117e99dcb049588bcc935"
+SRC_URI = "git://forge.moderndesktop.dev/BuddiesOfBudgie/budgie-desktop-services.git;protocol=https;nobranch=1;tag=${PV}"
+SRCREV = "fcb4aeec470bccd32510dfec3d055f536ff76156"
 
 DEPENDS += "extra-cmake-modules qtbase qttools-native wayland wayland-native wayland-protocols kwayland libtoml11"
 
