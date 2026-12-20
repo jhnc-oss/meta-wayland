@@ -21,7 +21,7 @@ DEPENDS = " \
 	wayland-protocols \
 "
 
-SRCREV = "c4491417f4d716d27d24428708de565d1636d689"
+SRCREV = "c4c6e6ab610e4a6bfd277017abfc218e82a20dfe"
 
 inherit meson pkgconfig features_check
 
