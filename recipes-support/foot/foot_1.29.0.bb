@@ -23,7 +23,7 @@ SRC_URI = " \
 	file://0001-generate-version.sh-dont-try-to-fetch-version-from-g.patch \
 "
 
-SRCREV = "ab33c9a19d626f8d0ac0bd1adfdba21946ada948"
+SRCREV = "da1a14a4ebe8154ef3609ef5faf69bad4888fba9"
 
 PACKAGECONFIG[grapheme-clustering] = "-Dgrapheme-clustering=enabled,-Dgrapheme-clustering=disabled,utf8proc"
 PACKAGECONFIG[manpages] = "-Ddocs=enabled,-Ddocs=disabled,scdoc-native"
